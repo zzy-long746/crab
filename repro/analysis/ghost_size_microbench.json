@@ -1,0 +1,128 @@
+[
+  {
+    "ghost_size_mb": 0,
+    "dump_ms_mean": 384.86,
+    "restore_ms_mean": 159.48,
+    "total_image_mb": 3.16,
+    "ghost_img_mb": 0.0,
+    "trials": [
+      {
+        "dump_ms": 551.34,
+        "restore_ms": 180.06,
+        "img_mb": 3.45,
+        "ghost_mb": 0.0
+      },
+      {
+        "dump_ms": 218.38,
+        "restore_ms": 138.9,
+        "img_mb": 2.86,
+        "ghost_mb": 0.0
+      }
+    ]
+  },
+  {
+    "ghost_size_mb": 1,
+    "dump_ms_mean": 223.91,
+    "restore_ms_mean": 143.02,
+    "total_image_mb": 4.87,
+    "ghost_img_mb": 1.0,
+    "trials": [
+      {
+        "dump_ms": 221.85,
+        "restore_ms": 138.08,
+        "img_mb": 4.86,
+        "ghost_mb": 1.0
+      },
+      {
+        "dump_ms": 225.97,
+        "restore_ms": 147.96,
+        "img_mb": 4.87,
+        "ghost_mb": 1.0
+      }
+    ]
+  },
+  {
+    "ghost_size_mb": 10,
+    "dump_ms_mean": 254.97,
+    "restore_ms_mean": 159.19,
+    "total_image_mb": 13.86,
+    "ghost_img_mb": 10.0,
+    "trials": [
+      {
+        "dump_ms": 240.13,
+        "restore_ms": 169.5,
+        "img_mb": 13.87,
+        "ghost_mb": 10.0
+      },
+      {
+        "dump_ms": 269.82,
+        "restore_ms": 148.87,
+        "img_mb": 13.86,
+        "ghost_mb": 10.0
+      }
+    ]
+  },
+  {
+    "ghost_size_mb": 50,
+    "dump_ms_mean": 251.29,
+    "restore_ms_mean": 225.6,
+    "total_image_mb": 53.86,
+    "ghost_img_mb": 50.0,
+    "trials": [
+      {
+        "dump_ms": 190.78,
+        "restore_ms": 220.42,
+        "img_mb": 53.86,
+        "ghost_mb": 50.0
+      },
+      {
+        "dump_ms": 311.81,
+        "restore_ms": 230.78,
+        "img_mb": 53.86,
+        "ghost_mb": 50.0
+      }
+    ]
+  },
+  {
+    "ghost_size_mb": 200,
+    "dump_ms_mean": 501.28,
+    "restore_ms_mean": 436.42,
+    "total_image_mb": 203.86,
+    "ghost_img_mb": 200.0,
+    "trials": [
+      {
+        "dump_ms": 563.1,
+        "restore_ms": 419.88,
+        "img_mb": 203.86,
+        "ghost_mb": 200.0
+      },
+      {
+        "dump_ms": 439.47,
+        "restore_ms": 452.96,
+        "img_mb": 203.86,
+        "ghost_mb": 200.0
+      }
+    ]
+  },
+  {
+    "ghost_size_mb": 500,
+    "dump_ms_mean": 1083.33,
+    "restore_ms_mean": 860.26,
+    "total_image_mb": 503.86,
+    "ghost_img_mb": 500.0,
+    "trials": [
+      {
+        "dump_ms": 1064.97,
+        "restore_ms": 854.25,
+        "img_mb": 503.86,
+        "ghost_mb": 500.0
+      },
+      {
+        "dump_ms": 1101.69,
+        "restore_ms": 866.28,
+        "img_mb": 503.86,
+        "ghost_mb": 500.0
+      }
+    ]
+  }
+]
