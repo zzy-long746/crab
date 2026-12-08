@@ -1,0 +1,20 @@
+scenario: fault
+mode: auto
+provider: openai
+agent: iflow
+llm_service: simulated_for_iflow
+llm_service_config:
+  max_tool_calls_before_finish: 12
+  response_delay_ms: 500
+sandboxes: 1
+iterations: 2
+phase_workers:
+  setup: 1
+  run: 1
+  verification: 1
+output: /proj/nfv-measurements-PG0/crab/targeted_experiments/exp3_iflow_agent_in_sandbox/fault.csv
+log_file: /proj/nfv-measurements-PG0/crab/targeted_experiments/exp3_iflow_agent_in_sandbox/fault.log
+log_level: debug
+scenario_options:
+  injection_rate: 0.0
+  first_forced_event_chunk: 1

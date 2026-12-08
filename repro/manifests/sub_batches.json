@@ -1,0 +1,285 @@
+{
+  "sub_batches": [
+    {
+      "dataset": "results/datasets/terminus_replay_batch201.jsonl",
+      "id": "201",
+      "rows": 2,
+      "source_batch": "02",
+      "tasks": [
+        "hf-model-inference"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch202.jsonl",
+      "id": "202",
+      "rows": 2,
+      "source_batch": "02",
+      "tasks": [
+        "fix-ocaml-gc"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch203.jsonl",
+      "id": "203",
+      "rows": 2,
+      "source_batch": "02",
+      "tasks": [
+        "mcmc-sampling-stan"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch204.jsonl",
+      "id": "204",
+      "rows": 1,
+      "source_batch": "02",
+      "tasks": [
+        "write-compressor"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch205.jsonl",
+      "id": "205",
+      "rows": 4,
+      "source_batch": "02",
+      "tasks": [
+        "bn-fit-modify",
+        "code-from-image",
+        "dna-assembly"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch206.jsonl",
+      "id": "206",
+      "rows": 4,
+      "source_batch": "02",
+      "tasks": [
+        "overfull-hbox",
+        "portfolio-optimization",
+        "sparql-university"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch207.jsonl",
+      "id": "207",
+      "rows": 2,
+      "source_batch": "03",
+      "tasks": [
+        "qemu-alpine-ssh"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch208.jsonl",
+      "id": "208",
+      "rows": 6,
+      "source_batch": "03",
+      "tasks": [
+        "cancel-async-tasks",
+        "constraints-scheduling",
+        "dna-insert",
+        "git-leak-recovery"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch209.jsonl",
+      "id": "209",
+      "rows": 6,
+      "source_batch": "03",
+      "tasks": [
+        "merge-diff-arc-agi-task",
+        "path-tracing-reverse",
+        "prove-plus-comm",
+        "sqlite-db-truncate"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch210.jsonl",
+      "id": "210",
+      "rows": 2,
+      "source_batch": "04",
+      "tasks": [
+        "llm-inference-batching-scheduler"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch211.jsonl",
+      "id": "211",
+      "rows": 1,
+      "source_batch": "04",
+      "tasks": [
+        "pytorch-model-recovery"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch212.jsonl",
+      "id": "212",
+      "rows": 7,
+      "source_batch": "04",
+      "tasks": [
+        "circuit-fibsqrt",
+        "feal-linear-cryptanalysis",
+        "financial-document-processor",
+        "openssl-selfsigned-cert"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch213.jsonl",
+      "id": "213",
+      "rows": 4,
+      "source_batch": "04",
+      "tasks": [
+        "protein-assembly",
+        "rstan-to-pystan",
+        "sqlite-with-gcov"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch214.jsonl",
+      "id": "214",
+      "rows": 1,
+      "source_batch": "05",
+      "tasks": [
+        "pytorch-model-cli"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch215.jsonl",
+      "id": "215",
+      "rows": 1,
+      "source_batch": "05",
+      "tasks": [
+        "qemu-startup"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch216.jsonl",
+      "id": "216",
+      "rows": 1,
+      "source_batch": "05",
+      "tasks": [
+        "torch-pipeline-parallelism"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch217.jsonl",
+      "id": "217",
+      "rows": 5,
+      "source_batch": "05",
+      "tasks": [
+        "cobol-modernization",
+        "fix-code-vulnerability",
+        "gcode-to-text"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch218.jsonl",
+      "id": "218",
+      "rows": 6,
+      "source_batch": "05",
+      "tasks": [
+        "log-summary-date-ranges",
+        "password-recovery",
+        "schemelike-metacircular-eval"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch219.jsonl",
+      "id": "219",
+      "rows": 1,
+      "source_batch": "06",
+      "tasks": [
+        "build-cython-ext"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch220.jsonl",
+      "id": "220",
+      "rows": 1,
+      "source_batch": "06",
+      "tasks": [
+        "build-pov-ray"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch221.jsonl",
+      "id": "221",
+      "rows": 2,
+      "source_batch": "06",
+      "tasks": [
+        "crack-7z-hash"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch222.jsonl",
+      "id": "222",
+      "rows": 1,
+      "source_batch": "06",
+      "tasks": [
+        "largest-eigenval"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch223.jsonl",
+      "id": "223",
+      "rows": 5,
+      "source_batch": "06",
+      "tasks": [
+        "chess-best-move",
+        "git-multibranch",
+        "modernize-scientific-stack"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch224.jsonl",
+      "id": "224",
+      "rows": 4,
+      "source_batch": "06",
+      "tasks": [
+        "pypi-server",
+        "query-optimize",
+        "video-processing"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch225.jsonl",
+      "id": "225",
+      "rows": 1,
+      "source_batch": "07",
+      "tasks": [
+        "build-pmars"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch226.jsonl",
+      "id": "226",
+      "rows": 1,
+      "source_batch": "07",
+      "tasks": [
+        "make-mips-interpreter"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch227.jsonl",
+      "id": "227",
+      "rows": 7,
+      "source_batch": "07",
+      "tasks": [
+        "break-filter-js-from-html",
+        "distribution-search",
+        "feal-differential-cryptanalysis",
+        "large-scale-text-editing"
+      ]
+    },
+    {
+      "dataset": "results/datasets/terminus_replay_batch228.jsonl",
+      "id": "228",
+      "rows": 6,
+      "source_batch": "07",
+      "tasks": [
+        "nginx-request-logging",
+        "reshard-c4-data",
+        "sanitize-git-repo",
+        "winning-avg-corewars"
+      ]
+    }
+  ]
+}

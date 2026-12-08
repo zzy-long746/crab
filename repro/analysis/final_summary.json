@@ -1,0 +1,1081 @@
+{
+  "by_source_batch": {
+    "01": {
+      "actual": 12,
+      "fault_failed": 2,
+      "fault_passed": 10,
+      "fault_rows": 12,
+      "replay_failed": 2,
+      "replay_passed": 12,
+      "rows": 14,
+      "skipped": 0,
+      "verification": 10
+    },
+    "02": {
+      "actual": 9,
+      "fault_failed": 0,
+      "fault_passed": 9,
+      "fault_rows": 9,
+      "replay_failed": 6,
+      "replay_passed": 9,
+      "rows": 15,
+      "skipped": 0,
+      "verification": 9
+    },
+    "03": {
+      "actual": 10,
+      "fault_failed": 1,
+      "fault_passed": 10,
+      "fault_rows": 11,
+      "replay_failed": 3,
+      "replay_passed": 11,
+      "rows": 14,
+      "skipped": 1,
+      "verification": 11
+    },
+    "04": {
+      "actual": 11,
+      "fault_failed": 1,
+      "fault_passed": 10,
+      "fault_rows": 11,
+      "replay_failed": 3,
+      "replay_passed": 11,
+      "rows": 14,
+      "skipped": 0,
+      "verification": 10
+    },
+    "05": {
+      "actual": 10,
+      "fault_failed": 0,
+      "fault_passed": 10,
+      "fault_rows": 10,
+      "replay_failed": 4,
+      "replay_passed": 10,
+      "rows": 14,
+      "skipped": 0,
+      "verification": 10
+    },
+    "06": {
+      "actual": 7,
+      "fault_failed": 1,
+      "fault_passed": 6,
+      "fault_rows": 7,
+      "replay_failed": 7,
+      "replay_passed": 7,
+      "rows": 14,
+      "skipped": 0,
+      "verification": 6
+    },
+    "07": {
+      "actual": 10,
+      "fault_failed": 1,
+      "fault_passed": 9,
+      "fault_rows": 10,
+      "replay_failed": 5,
+      "replay_passed": 10,
+      "rows": 15,
+      "skipped": 0,
+      "verification": 9
+    }
+  },
+  "fault_failures": [
+    {
+      "actual_injected": true,
+      "batch": "01",
+      "events_injected": "1",
+      "group": "short",
+      "index": 1,
+      "reason": "verification=verification_error",
+      "recoveries_succeeded": "1",
+      "sandbox_id": "fault-1",
+      "source": "01",
+      "task_id": "regex-log",
+      "trial": "regex-log__AEanV5S",
+      "verification_status": "verification_error"
+    },
+    {
+      "actual_injected": true,
+      "batch": "01",
+      "events_injected": "1",
+      "group": "short",
+      "index": 2,
+      "reason": "verification=verification_error",
+      "recoveries_succeeded": "1",
+      "sandbox_id": "fault-2",
+      "source": "01",
+      "task_id": "regex-log",
+      "trial": "regex-log__tXcS3om",
+      "verification_status": "verification_error"
+    },
+    {
+      "actual_injected": false,
+      "batch": "208",
+      "events_injected": "1",
+      "group": "normal",
+      "index": 0,
+      "reason": "fault_injection_skipped",
+      "recoveries_succeeded": "1",
+      "sandbox_id": "fault-0",
+      "source": "03",
+      "task_error": "",
+      "task_id": "constraints-scheduling",
+      "trial": "constraints-scheduling__qymhLz4",
+      "verification_status": "passed"
+    },
+    {
+      "actual_injected": true,
+      "batch": "213",
+      "events_injected": "1",
+      "group": "normal",
+      "index": 3,
+      "reason": "verification=failed",
+      "recoveries_succeeded": "1",
+      "sandbox_id": "fault-3",
+      "source": "04",
+      "task_error": "",
+      "task_id": "sqlite-with-gcov",
+      "trial": "sqlite-with-gcov__uxijX92",
+      "verification_status": "failed"
+    },
+    {
+      "actual_injected": true,
+      "batch": "220",
+      "events_injected": "1",
+      "group": "normal",
+      "index": 0,
+      "reason": "verification=failed",
+      "recoveries_succeeded": "1",
+      "sandbox_id": "fault-0",
+      "source": "06",
+      "task_error": "",
+      "task_id": "build-pov-ray",
+      "trial": "build-pov-ray__oqNZo8y",
+      "verification_status": "failed"
+    },
+    {
+      "actual_injected": true,
+      "batch": "225",
+      "events_injected": "1",
+      "group": "normal",
+      "index": 0,
+      "reason": "verification=failed",
+      "recoveries_succeeded": "1",
+      "sandbox_id": "fault-0",
+      "source": "07",
+      "task_error": "",
+      "task_id": "build-pmars",
+      "trial": "build-pmars__oUXMKkP",
+      "verification_status": "failed"
+    }
+  ],
+  "missing_summaries": [],
+  "overall": {
+    "actual": 69,
+    "fault_failed": 6,
+    "fault_passed": 64,
+    "fault_rows": 70,
+    "replay_failed": 30,
+    "replay_passed": 70,
+    "rows": 100,
+    "skipped": 1,
+    "verification": 65
+  },
+  "replay_failures": [
+    {
+      "batch": "01",
+      "index": 7,
+      "reason": "verification=failed",
+      "source": "01",
+      "task_error": "",
+      "task_id": "mailman",
+      "trial": "mailman__5W9BZFV",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "01",
+      "index": 13,
+      "reason": "verification=task_failed; task_error=TimeoutError; cursor=3/6",
+      "source": "01",
+      "task_error": "TimeoutError",
+      "task_id": "vulnerable-secret",
+      "trial": "vulnerable-secret__2yzBY8V",
+      "verification_status": "task_failed"
+    },
+    {
+      "batch": "203",
+      "index": 0,
+      "reason": "verification=failed",
+      "source": "02",
+      "task_error": "",
+      "task_id": "mcmc-sampling-stan",
+      "trial": "mcmc-sampling-stan__Ft8d9dD",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "203",
+      "index": 1,
+      "reason": "verification=failed",
+      "source": "02",
+      "task_error": "",
+      "task_id": "mcmc-sampling-stan",
+      "trial": "mcmc-sampling-stan__pqzguKq",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "205",
+      "index": 3,
+      "reason": "verification=verification_error",
+      "source": "02",
+      "task_error": "",
+      "task_id": "dna-assembly",
+      "trial": "dna-assembly__fnqSBnS",
+      "verification_status": "verification_error"
+    },
+    {
+      "batch": "206",
+      "index": 0,
+      "reason": "verification=verification_error",
+      "source": "02",
+      "task_error": "",
+      "task_id": "overfull-hbox",
+      "trial": "overfull-hbox__RhLQrUa",
+      "verification_status": "verification_error"
+    },
+    {
+      "batch": "208",
+      "index": 3,
+      "reason": "verification=verification_error",
+      "source": "03",
+      "task_error": "",
+      "task_id": "dna-insert",
+      "trial": "dna-insert__HkG6PoY",
+      "verification_status": "verification_error"
+    },
+    {
+      "batch": "212",
+      "index": 3,
+      "reason": "verification=failed",
+      "source": "04",
+      "task_error": "",
+      "task_id": "financial-document-processor",
+      "trial": "financial-document-processor__quGQnjs",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "212",
+      "index": 4,
+      "reason": "verification=failed",
+      "source": "04",
+      "task_error": "",
+      "task_id": "financial-document-processor",
+      "trial": "financial-document-processor__Brem5fe",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "216",
+      "index": 0,
+      "reason": "verification=task_failed; task_error=TimeoutError; cursor=12/21",
+      "source": "05",
+      "task_error": "TimeoutError",
+      "task_id": "torch-pipeline-parallelism",
+      "trial": "torch-pipeline-parallelism__NGy2mhk",
+      "verification_status": "task_failed"
+    },
+    {
+      "batch": "218",
+      "index": 0,
+      "reason": "verification=verification_error",
+      "source": "05",
+      "task_error": "",
+      "task_id": "log-summary-date-ranges",
+      "trial": "log-summary-date-ranges__DHkqMZU",
+      "verification_status": "verification_error"
+    },
+    {
+      "batch": "218",
+      "index": 1,
+      "reason": "verification=verification_error",
+      "source": "05",
+      "task_error": "",
+      "task_id": "log-summary-date-ranges",
+      "trial": "log-summary-date-ranges__GjxMhJQ",
+      "verification_status": "verification_error"
+    },
+    {
+      "batch": "219",
+      "index": 0,
+      "reason": "verification=failed",
+      "source": "06",
+      "task_error": "",
+      "task_id": "build-cython-ext",
+      "trial": "build-cython-ext__oQHJmRc",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "221",
+      "index": 0,
+      "reason": "verification=task_failed; task_error=TimeoutError; cursor=5/15",
+      "source": "06",
+      "task_error": "TimeoutError",
+      "task_id": "crack-7z-hash",
+      "trial": "crack-7z-hash__cprXxMR",
+      "verification_status": "task_failed"
+    },
+    {
+      "batch": "221",
+      "index": 1,
+      "reason": "verification=task_failed; task_error=TimeoutError; cursor=2/17",
+      "source": "06",
+      "task_error": "TimeoutError",
+      "task_id": "crack-7z-hash",
+      "trial": "crack-7z-hash__ztZDBwF",
+      "verification_status": "task_failed"
+    },
+    {
+      "batch": "223",
+      "index": 1,
+      "reason": "verification=failed",
+      "source": "06",
+      "task_error": "",
+      "task_id": "git-multibranch",
+      "trial": "git-multibranch__mxBpePj",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "223",
+      "index": 2,
+      "reason": "verification=failed",
+      "source": "06",
+      "task_error": "",
+      "task_id": "git-multibranch",
+      "trial": "git-multibranch__atrL8uo",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "224",
+      "index": 0,
+      "reason": "verification=failed",
+      "source": "06",
+      "task_error": "",
+      "task_id": "pypi-server",
+      "trial": "pypi-server__z4KsfoD",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "224",
+      "index": 1,
+      "reason": "verification=failed",
+      "source": "06",
+      "task_error": "",
+      "task_id": "pypi-server",
+      "trial": "pypi-server__2CdsxsB",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "227",
+      "index": 0,
+      "reason": "verification=failed",
+      "source": "07",
+      "task_error": "",
+      "task_id": "break-filter-js-from-html",
+      "trial": "break-filter-js-from-html__pEfFfMc",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "227",
+      "index": 1,
+      "reason": "verification=failed",
+      "source": "07",
+      "task_error": "",
+      "task_id": "break-filter-js-from-html",
+      "trial": "break-filter-js-from-html__pNSLPtX",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "228",
+      "index": 0,
+      "reason": "verification=failed",
+      "source": "07",
+      "task_error": "",
+      "task_id": "nginx-request-logging",
+      "trial": "nginx-request-logging__FUBAxQs",
+      "verification_status": "failed"
+    },
+    {
+      "batch": "228",
+      "index": 1,
+      "reason": "verification=failed",
+      "source": "07",
+      "task_error": "",
+      "task_id": "nginx-request-logging",
+      "trial": "nginx-request-logging__CMacuNL",
+      "verification_status": "failed"
+    }
+  ],
+  "setup_failures": [
+    {
+      "batch": "201",
+      "replay_status": "setup_failed",
+      "rows_failed": 2,
+      "source": "02",
+      "tasks": [
+        "hf-model-inference"
+      ]
+    },
+    {
+      "batch": "207",
+      "replay_status": "setup_failed",
+      "rows_failed": 2,
+      "source": "03",
+      "tasks": [
+        "qemu-alpine-ssh"
+      ]
+    },
+    {
+      "batch": "211",
+      "replay_status": "setup_failed",
+      "rows_failed": 1,
+      "source": "04",
+      "tasks": [
+        "pytorch-model-recovery"
+      ]
+    },
+    {
+      "batch": "215",
+      "replay_status": "setup_failed",
+      "rows_failed": 1,
+      "source": "05",
+      "tasks": [
+        "qemu-startup"
+      ]
+    },
+    {
+      "batch": "226",
+      "replay_status": "setup_failed",
+      "rows_failed": 1,
+      "source": "07",
+      "tasks": [
+        "make-mips-interpreter"
+      ]
+    }
+  ],
+  "sub_batches": [
+    {
+      "batch": "01",
+      "fault": {
+        "actual_fault_injected": 12,
+        "failed": 2,
+        "fault_injection_skipped": 0,
+        "passed": 10,
+        "rows": 12,
+        "status": "completed",
+        "verification_passed": 10
+      },
+      "replay_failed": 2,
+      "replay_passed": 12,
+      "replay_status": "completed",
+      "rows": 14,
+      "source": "01",
+      "tasks": [
+        "count-dataset-tokens",
+        "custom-memory-heap-crash",
+        "extract-elf",
+        "kv-store-grpc",
+        "mailman",
+        "multi-source-data-merger",
+        "regex-chess",
+        "regex-log",
+        "vulnerable-secret"
+      ]
+    },
+    {
+      "batch": "201",
+      "fault": {
+        "actual_fault_injected": 0,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 0,
+        "rows": 0,
+        "status": "not_run",
+        "verification_passed": 0
+      },
+      "replay_failed": 2,
+      "replay_passed": 0,
+      "replay_status": "setup_failed",
+      "rows": 2,
+      "source": "02",
+      "tasks": [
+        "hf-model-inference"
+      ]
+    },
+    {
+      "batch": "202",
+      "fault": {
+        "actual_fault_injected": 2,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 2,
+        "rows": 2,
+        "status": "completed",
+        "verification_passed": 2
+      },
+      "replay_failed": 0,
+      "replay_passed": 2,
+      "replay_status": "completed",
+      "rows": 2,
+      "source": "02",
+      "tasks": [
+        "fix-ocaml-gc"
+      ]
+    },
+    {
+      "batch": "203",
+      "fault": {
+        "actual_fault_injected": 0,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 0,
+        "rows": 0,
+        "status": "skipped_no_passed_replay",
+        "verification_passed": 0
+      },
+      "replay_failed": 2,
+      "replay_passed": 0,
+      "replay_status": "completed",
+      "rows": 2,
+      "source": "02",
+      "tasks": [
+        "mcmc-sampling-stan"
+      ]
+    },
+    {
+      "batch": "204",
+      "fault": {
+        "actual_fault_injected": 1,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 1,
+        "rows": 1,
+        "status": "completed",
+        "verification_passed": 1
+      },
+      "replay_failed": 0,
+      "replay_passed": 1,
+      "replay_status": "completed",
+      "rows": 1,
+      "source": "02",
+      "tasks": [
+        "write-compressor"
+      ]
+    },
+    {
+      "batch": "205",
+      "fault": {
+        "actual_fault_injected": 3,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 3,
+        "rows": 3,
+        "status": "completed",
+        "verification_passed": 3
+      },
+      "replay_failed": 1,
+      "replay_passed": 3,
+      "replay_status": "completed",
+      "rows": 4,
+      "source": "02",
+      "tasks": [
+        "bn-fit-modify",
+        "code-from-image",
+        "dna-assembly"
+      ]
+    },
+    {
+      "batch": "206",
+      "fault": {
+        "actual_fault_injected": 3,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 3,
+        "rows": 3,
+        "status": "completed",
+        "verification_passed": 3
+      },
+      "replay_failed": 1,
+      "replay_passed": 3,
+      "replay_status": "completed",
+      "rows": 4,
+      "source": "02",
+      "tasks": [
+        "overfull-hbox",
+        "portfolio-optimization",
+        "sparql-university"
+      ]
+    },
+    {
+      "batch": "207",
+      "fault": {
+        "actual_fault_injected": 0,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 0,
+        "rows": 0,
+        "status": "not_run",
+        "verification_passed": 0
+      },
+      "replay_failed": 2,
+      "replay_passed": 0,
+      "replay_status": "setup_failed",
+      "rows": 2,
+      "source": "03",
+      "tasks": [
+        "qemu-alpine-ssh"
+      ]
+    },
+    {
+      "batch": "208",
+      "fault": {
+        "actual_fault_injected": 4,
+        "failed": 1,
+        "fault_injection_skipped": 1,
+        "passed": 4,
+        "rows": 5,
+        "status": "completed",
+        "verification_passed": 5
+      },
+      "replay_failed": 1,
+      "replay_passed": 5,
+      "replay_status": "completed",
+      "rows": 6,
+      "source": "03",
+      "tasks": [
+        "cancel-async-tasks",
+        "constraints-scheduling",
+        "dna-insert",
+        "git-leak-recovery"
+      ]
+    },
+    {
+      "batch": "209",
+      "fault": {
+        "actual_fault_injected": 6,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 6,
+        "rows": 6,
+        "status": "completed",
+        "verification_passed": 6
+      },
+      "replay_failed": 0,
+      "replay_passed": 6,
+      "replay_status": "completed",
+      "rows": 6,
+      "source": "03",
+      "tasks": [
+        "merge-diff-arc-agi-task",
+        "path-tracing-reverse",
+        "prove-plus-comm",
+        "sqlite-db-truncate"
+      ]
+    },
+    {
+      "batch": "210",
+      "fault": {
+        "actual_fault_injected": 2,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 2,
+        "rows": 2,
+        "status": "completed",
+        "verification_passed": 2
+      },
+      "replay_failed": 0,
+      "replay_passed": 2,
+      "replay_status": "completed",
+      "rows": 2,
+      "source": "04",
+      "tasks": [
+        "llm-inference-batching-scheduler"
+      ]
+    },
+    {
+      "batch": "211",
+      "fault": {
+        "actual_fault_injected": 0,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 0,
+        "rows": 0,
+        "status": "not_run",
+        "verification_passed": 0
+      },
+      "replay_failed": 1,
+      "replay_passed": 0,
+      "replay_status": "setup_failed",
+      "rows": 1,
+      "source": "04",
+      "tasks": [
+        "pytorch-model-recovery"
+      ]
+    },
+    {
+      "batch": "212",
+      "fault": {
+        "actual_fault_injected": 5,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 5,
+        "rows": 5,
+        "status": "completed",
+        "verification_passed": 5
+      },
+      "replay_failed": 2,
+      "replay_passed": 5,
+      "replay_status": "completed",
+      "rows": 7,
+      "source": "04",
+      "tasks": [
+        "circuit-fibsqrt",
+        "feal-linear-cryptanalysis",
+        "financial-document-processor",
+        "openssl-selfsigned-cert"
+      ]
+    },
+    {
+      "batch": "213",
+      "fault": {
+        "actual_fault_injected": 4,
+        "failed": 1,
+        "fault_injection_skipped": 0,
+        "passed": 3,
+        "rows": 4,
+        "status": "completed",
+        "verification_passed": 3
+      },
+      "replay_failed": 0,
+      "replay_passed": 4,
+      "replay_status": "completed",
+      "rows": 4,
+      "source": "04",
+      "tasks": [
+        "protein-assembly",
+        "rstan-to-pystan",
+        "sqlite-with-gcov"
+      ]
+    },
+    {
+      "batch": "214",
+      "fault": {
+        "actual_fault_injected": 1,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 1,
+        "rows": 1,
+        "status": "completed",
+        "verification_passed": 1
+      },
+      "replay_failed": 0,
+      "replay_passed": 1,
+      "replay_status": "completed",
+      "rows": 1,
+      "source": "05",
+      "tasks": [
+        "pytorch-model-cli"
+      ]
+    },
+    {
+      "batch": "215",
+      "fault": {
+        "actual_fault_injected": 0,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 0,
+        "rows": 0,
+        "status": "not_run",
+        "verification_passed": 0
+      },
+      "replay_failed": 1,
+      "replay_passed": 0,
+      "replay_status": "setup_failed",
+      "rows": 1,
+      "source": "05",
+      "tasks": [
+        "qemu-startup"
+      ]
+    },
+    {
+      "batch": "216",
+      "fault": {
+        "actual_fault_injected": 0,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 0,
+        "rows": 0,
+        "status": "skipped_no_passed_replay",
+        "verification_passed": 0
+      },
+      "replay_failed": 1,
+      "replay_passed": 0,
+      "replay_status": "completed",
+      "rows": 1,
+      "source": "05",
+      "tasks": [
+        "torch-pipeline-parallelism"
+      ]
+    },
+    {
+      "batch": "217",
+      "fault": {
+        "actual_fault_injected": 5,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 5,
+        "rows": 5,
+        "status": "completed",
+        "verification_passed": 5
+      },
+      "replay_failed": 0,
+      "replay_passed": 5,
+      "replay_status": "completed",
+      "rows": 5,
+      "source": "05",
+      "tasks": [
+        "cobol-modernization",
+        "fix-code-vulnerability",
+        "gcode-to-text"
+      ]
+    },
+    {
+      "batch": "218",
+      "fault": {
+        "actual_fault_injected": 4,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 4,
+        "rows": 4,
+        "status": "completed",
+        "verification_passed": 4
+      },
+      "replay_failed": 2,
+      "replay_passed": 4,
+      "replay_status": "completed",
+      "rows": 6,
+      "source": "05",
+      "tasks": [
+        "log-summary-date-ranges",
+        "password-recovery",
+        "schemelike-metacircular-eval"
+      ]
+    },
+    {
+      "batch": "219",
+      "fault": {
+        "actual_fault_injected": 0,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 0,
+        "rows": 0,
+        "status": "skipped_no_passed_replay",
+        "verification_passed": 0
+      },
+      "replay_failed": 1,
+      "replay_passed": 0,
+      "replay_status": "completed",
+      "rows": 1,
+      "source": "06",
+      "tasks": [
+        "build-cython-ext"
+      ]
+    },
+    {
+      "batch": "220",
+      "fault": {
+        "actual_fault_injected": 1,
+        "failed": 1,
+        "fault_injection_skipped": 0,
+        "passed": 0,
+        "rows": 1,
+        "status": "completed",
+        "verification_passed": 0
+      },
+      "replay_failed": 0,
+      "replay_passed": 1,
+      "replay_status": "completed",
+      "rows": 1,
+      "source": "06",
+      "tasks": [
+        "build-pov-ray"
+      ]
+    },
+    {
+      "batch": "221",
+      "fault": {
+        "actual_fault_injected": 0,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 0,
+        "rows": 0,
+        "status": "skipped_no_passed_replay",
+        "verification_passed": 0
+      },
+      "replay_failed": 2,
+      "replay_passed": 0,
+      "replay_status": "completed",
+      "rows": 2,
+      "source": "06",
+      "tasks": [
+        "crack-7z-hash"
+      ]
+    },
+    {
+      "batch": "222",
+      "fault": {
+        "actual_fault_injected": 1,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 1,
+        "rows": 1,
+        "status": "completed",
+        "verification_passed": 1
+      },
+      "replay_failed": 0,
+      "replay_passed": 1,
+      "replay_status": "completed",
+      "rows": 1,
+      "source": "06",
+      "tasks": [
+        "largest-eigenval"
+      ]
+    },
+    {
+      "batch": "223",
+      "fault": {
+        "actual_fault_injected": 3,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 3,
+        "rows": 3,
+        "status": "completed",
+        "verification_passed": 3
+      },
+      "replay_failed": 2,
+      "replay_passed": 3,
+      "replay_status": "completed",
+      "rows": 5,
+      "source": "06",
+      "tasks": [
+        "chess-best-move",
+        "git-multibranch",
+        "modernize-scientific-stack"
+      ]
+    },
+    {
+      "batch": "224",
+      "fault": {
+        "actual_fault_injected": 2,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 2,
+        "rows": 2,
+        "status": "completed",
+        "verification_passed": 2
+      },
+      "replay_failed": 2,
+      "replay_passed": 2,
+      "replay_status": "completed",
+      "rows": 4,
+      "source": "06",
+      "tasks": [
+        "pypi-server",
+        "query-optimize",
+        "video-processing"
+      ]
+    },
+    {
+      "batch": "225",
+      "fault": {
+        "actual_fault_injected": 1,
+        "failed": 1,
+        "fault_injection_skipped": 0,
+        "passed": 0,
+        "rows": 1,
+        "status": "completed",
+        "verification_passed": 0
+      },
+      "replay_failed": 0,
+      "replay_passed": 1,
+      "replay_status": "completed",
+      "rows": 1,
+      "source": "07",
+      "tasks": [
+        "build-pmars"
+      ]
+    },
+    {
+      "batch": "226",
+      "fault": {
+        "actual_fault_injected": 0,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 0,
+        "rows": 0,
+        "status": "not_run",
+        "verification_passed": 0
+      },
+      "replay_failed": 1,
+      "replay_passed": 0,
+      "replay_status": "setup_failed",
+      "rows": 1,
+      "source": "07",
+      "tasks": [
+        "make-mips-interpreter"
+      ]
+    },
+    {
+      "batch": "227",
+      "fault": {
+        "actual_fault_injected": 5,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 5,
+        "rows": 5,
+        "status": "completed",
+        "verification_passed": 5
+      },
+      "replay_failed": 2,
+      "replay_passed": 5,
+      "replay_status": "completed",
+      "rows": 7,
+      "source": "07",
+      "tasks": [
+        "break-filter-js-from-html",
+        "distribution-search",
+        "feal-differential-cryptanalysis",
+        "large-scale-text-editing"
+      ]
+    },
+    {
+      "batch": "228",
+      "fault": {
+        "actual_fault_injected": 4,
+        "failed": 0,
+        "fault_injection_skipped": 0,
+        "passed": 4,
+        "rows": 4,
+        "status": "completed",
+        "verification_passed": 4
+      },
+      "replay_failed": 2,
+      "replay_passed": 4,
+      "replay_status": "completed",
+      "rows": 6,
+      "source": "07",
+      "tasks": [
+        "nginx-request-logging",
+        "reshard-c4-data",
+        "sanitize-git-repo",
+        "winning-avg-corewars"
+      ]
+    }
+  ]
+}

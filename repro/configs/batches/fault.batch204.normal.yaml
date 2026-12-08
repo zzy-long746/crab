@@ -1,0 +1,18 @@
+scenario: fault
+mode: auto
+provider: openai
+agent: terminus
+llm_service: terminus_trace_replay
+task_dataset: /users/IcyLI/workspace/crab-reproduction/results/datasets/terminus_replay_batch204_fault_normal.jsonl
+sandboxes: 1
+iterations: 3
+phase_workers:
+  setup: 4
+  run: 4
+  verification: 2
+output: /proj/nfv-measurements-PG0/crab/batches/batch204/fault_normal.csv
+log_file: /proj/nfv-measurements-PG0/crab/batches/batch204/fault_normal.log
+log_level: info
+scenario_options:
+  injection_rate: 0.0
+  first_forced_event_chunk: 2

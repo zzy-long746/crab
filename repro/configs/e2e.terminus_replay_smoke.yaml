@@ -1,0 +1,15 @@
+scenario: e2e
+mode: manual
+provider: openai
+agent: terminus
+llm_service: terminus_trace_replay
+task_dataset: ../../results/datasets/terminus_replay_100.jsonl
+sandboxes: 1
+iterations: 1
+phase_workers:
+  setup: 1
+  run: 1
+  verification: 1
+output: ../../logs/terminus_replay_smoke/e2e.csv
+log_file: ../../logs/terminus_replay_smoke/e2e.log
+log_level: info

@@ -1,0 +1,17 @@
+scenario: fault
+mode: auto
+provider: openai
+agent: simulated
+llm_service: simulated
+sandboxes: 1
+iterations: 3
+phase_workers:
+  setup: 1
+  run: 1
+  verification: 1
+output: /proj/nfv-measurements-PG0/crab/targeted_experiments/exp3_agent_in_sandbox/fault.csv
+log_file: /proj/nfv-measurements-PG0/crab/targeted_experiments/exp3_agent_in_sandbox/fault.log
+log_level: debug
+scenario_options:
+  injection_rate: 0.0
+  first_forced_event_chunk: 2

@@ -1,0 +1,15 @@
+scenario: e2e
+mode: manual
+provider: openai
+agent: terminus
+llm_service: terminus_trace_replay
+task_dataset: /users/IcyLI/workspace/crab-reproduction/results/datasets/terminus_replay_batch218.jsonl
+sandboxes: 6
+iterations: 1
+phase_workers:
+  setup: 1
+  run: 4
+  verification: 2
+output: /proj/nfv-measurements-PG0/crab/batches/batch218/replay.csv
+log_file: /proj/nfv-measurements-PG0/crab/batches/batch218/replay.log
+log_level: info

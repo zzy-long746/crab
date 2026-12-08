@@ -1,0 +1,20 @@
+scenario: fault
+mode: auto
+provider: openai
+agent: terminus
+llm_service: terminus_trace_replay
+task_dataset: /users/IcyLI/workspace/crab-reproduction/results/datasets/exp2_light8.jsonl
+sandboxes: 8
+iterations: 3
+phase_workers:
+  setup: 4
+  run: 4
+  verification: 2
+executor:
+  checkpoint_scheduling_policy: fifo
+output: /proj/nfv-measurements-PG0/crab/targeted_experiments/exp2_concurrency_scheduling/c4_crab/fault.csv
+log_file: /proj/nfv-measurements-PG0/crab/targeted_experiments/exp2_concurrency_scheduling/c4_crab/fault.log
+log_level: info
+scenario_options:
+  injection_rate: 0.0
+  first_forced_event_chunk: 2

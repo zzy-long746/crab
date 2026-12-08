@@ -1,0 +1,444 @@
+{
+  "fig13_sparsity": {
+    "all_turns": {
+      "counts": {
+        "filesystem_only": 216,
+        "full": 171,
+        "process_only": 0,
+        "skip": 223
+      },
+      "pct": {
+        "filesystem_only": 35.41,
+        "full": 28.03,
+        "process_only": 0.0,
+        "skip": 36.56
+      },
+      "total_turns": 610
+    },
+    "by_outcome": {
+      "passed_64": {
+        "counts": {
+          "filesystem_only": 214,
+          "full": 136,
+          "process_only": 0,
+          "skip": 219
+        },
+        "pct": {
+          "filesystem_only": 37.61,
+          "full": 23.9,
+          "process_only": 0.0,
+          "skip": 38.49
+        },
+        "total_turns": 569
+      },
+      "real_failure_3": {
+        "counts": {
+          "filesystem_only": 2,
+          "full": 35,
+          "process_only": 0,
+          "skip": 4
+        },
+        "pct": {
+          "filesystem_only": 4.88,
+          "full": 85.37,
+          "process_only": 0.0,
+          "skip": 9.76
+        },
+        "total_turns": 41
+      }
+    },
+    "checkpoint_flow_outcomes": {
+      "failed:full": 66,
+      "skipped:none": 223,
+      "succeeded:filesystem_only": 216,
+      "succeeded:full": 105
+    },
+    "checkpoint_flow_outcomes_by_outcome": {
+      "passed_64": {
+        "failed:full": 35,
+        "skipped:none": 219,
+        "succeeded:filesystem_only": 214,
+        "succeeded:full": 101
+      },
+      "real_failure_3": {
+        "failed:full": 31,
+        "skipped:none": 4,
+        "succeeded:filesystem_only": 2,
+        "succeeded:full": 4
+      }
+    },
+    "excluding_initial_bootstrap": {
+      "counts": {
+        "filesystem_only": 216,
+        "full": 104,
+        "process_only": 0,
+        "skip": 223
+      },
+      "pct": {
+        "filesystem_only": 39.78,
+        "full": 19.15,
+        "process_only": 0.0,
+        "skip": 41.07
+      },
+      "total_turns": 543
+    },
+    "reasons": {
+      "llm_request_window_available": 320,
+      "no_change_signal": 217,
+      "no_previous_checkpoint": 67,
+      "sandbox_not_running": 6
+    }
+  },
+  "fig14_16_component_overhead_ms": {
+    "coordinator_forward_ms": {
+      "count": 610,
+      "max": 9.414,
+      "mean": 3.52,
+      "min": 1.213,
+      "p50": 3.626,
+      "p75": 4.237,
+      "p90": 4.995,
+      "p95": 5.79,
+      "p99": 6.955
+    },
+    "coordinator_response_gate_wait_ms": {
+      "count": 610,
+      "max": 24406.716,
+      "mean": 784.74,
+      "min": 16.019,
+      "p50": 340.587,
+      "p75": 471.613,
+      "p90": 677.019,
+      "p95": 1142.616,
+      "p99": 15406.836
+    },
+    "inspector_query_ms": {
+      "count": 0,
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "p50": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "p95": 0.0,
+      "p99": 0.0
+    },
+    "scheduler_evaluate_ms": {
+      "count": 610,
+      "max": 2.153,
+      "mean": 0.284,
+      "min": 0.061,
+      "p50": 0.245,
+      "p75": 0.38,
+      "p90": 0.475,
+      "p95": 0.586,
+      "p99": 1.141
+    }
+  },
+  "fig17_checkpoint_latency": {
+    "filesystem_only_total_ms": {
+      "count": 216,
+      "max": 5335.945,
+      "mean": 587.307,
+      "min": 120.674,
+      "p50": 228.241,
+      "p75": 312.575,
+      "p90": 539.553,
+      "p95": 5135.762,
+      "p99": 5249.858
+    },
+    "filesystem_worker_ms": {
+      "count": 321,
+      "max": 24203.915,
+      "mean": 333.518,
+      "min": 95.013,
+      "p50": 187.417,
+      "p75": 304.229,
+      "p90": 461.56,
+      "p95": 568.346,
+      "p99": 1246.766
+    },
+    "fs_written_mb": {
+      "count": 311,
+      "max": 5401.296,
+      "mean": 40.741,
+      "min": 0.012,
+      "p50": 0.202,
+      "p75": 0.392,
+      "p90": 26.711,
+      "p95": 150.498,
+      "p99": 490.922
+    },
+    "full_total_ms": {
+      "count": 105,
+      "max": 24251.585,
+      "mean": 802.908,
+      "min": 202.515,
+      "p50": 462.676,
+      "p75": 528.829,
+      "p90": 653.615,
+      "p95": 1279.634,
+      "p99": 5328.844
+    },
+    "metadata_ms": {
+      "count": 321,
+      "max": 18.887,
+      "mean": 3.932,
+      "min": 1.676,
+      "p50": 3.472,
+      "p75": 4.036,
+      "p90": 5.815,
+      "p95": 7.477,
+      "p99": 13.824
+    },
+    "overall_total_ms": {
+      "count": 321,
+      "max": 24251.585,
+      "mean": 657.831,
+      "min": 120.674,
+      "p50": 254.689,
+      "p75": 468.321,
+      "p90": 633.665,
+      "p95": 5125.718,
+      "p99": 5266.614
+    },
+    "process_size_mb": {
+      "count": 105,
+      "max": 2060.245,
+      "mean": 49.842,
+      "min": 1.509,
+      "p50": 1.796,
+      "p75": 2.698,
+      "p90": 61.572,
+      "p95": 114.754,
+      "p99": 1721.266
+    },
+    "process_worker_ms": {
+      "count": 105,
+      "max": 3333.105,
+      "mean": 322.07,
+      "min": 164.264,
+      "p50": 242.009,
+      "p75": 283.043,
+      "p90": 429.688,
+      "p95": 491.974,
+      "p99": 2892.565
+    },
+    "quantile_buckets": [
+      {
+        "bucket": "00-10",
+        "count": 32,
+        "filesystem_mean_ms": 114.34,
+        "full_ratio_pct": 0.0,
+        "metadata_mean_ms": 3.36,
+        "process_mean_ms": 0.0,
+        "total_mean_ms": 153.84
+      },
+      {
+        "bucket": "10-20",
+        "count": 32,
+        "filesystem_mean_ms": 130.22,
+        "full_ratio_pct": 0.0,
+        "metadata_mean_ms": 3.26,
+        "process_mean_ms": 0.0,
+        "total_mean_ms": 172.76
+      },
+      {
+        "bucket": "20-30",
+        "count": 32,
+        "filesystem_mean_ms": 159.37,
+        "full_ratio_pct": 9.4,
+        "metadata_mean_ms": 3.52,
+        "process_mean_ms": 16.48,
+        "total_mean_ms": 202.21
+      },
+      {
+        "bucket": "30-40",
+        "count": 32,
+        "filesystem_mean_ms": 179.99,
+        "full_ratio_pct": 15.6,
+        "metadata_mean_ms": 3.38,
+        "process_mean_ms": 27.6,
+        "total_mean_ms": 226.98
+      },
+      {
+        "bucket": "40-50",
+        "count": 32,
+        "filesystem_mean_ms": 185.86,
+        "full_ratio_pct": 31.2,
+        "metadata_mean_ms": 3.83,
+        "process_mean_ms": 58.36,
+        "total_mean_ms": 243.71
+      },
+      {
+        "bucket": "50-60",
+        "count": 32,
+        "filesystem_mean_ms": 196.6,
+        "full_ratio_pct": 46.9,
+        "metadata_mean_ms": 3.88,
+        "process_mean_ms": 100.66,
+        "total_mean_ms": 271.95
+      },
+      {
+        "bucket": "60-70",
+        "count": 32,
+        "filesystem_mean_ms": 265.36,
+        "full_ratio_pct": 40.6,
+        "metadata_mean_ms": 3.57,
+        "process_mean_ms": 98.74,
+        "total_mean_ms": 344.13
+      },
+      {
+        "bucket": "70-80",
+        "count": 32,
+        "filesystem_mean_ms": 359.39,
+        "full_ratio_pct": 59.4,
+        "metadata_mean_ms": 4.2,
+        "process_mean_ms": 170.74,
+        "total_mean_ms": 460.67
+      },
+      {
+        "bucket": "80-90",
+        "count": 32,
+        "filesystem_mean_ms": 430.81,
+        "full_ratio_pct": 84.4,
+        "metadata_mean_ms": 7.23,
+        "process_mean_ms": 279.16,
+        "total_mean_ms": 545.01
+      },
+      {
+        "bucket": "90-100",
+        "count": 33,
+        "filesystem_mean_ms": 1283.55,
+        "full_ratio_pct": 39.4,
+        "metadata_mean_ms": 3.11,
+        "process_mean_ms": 295.82,
+        "total_mean_ms": 3857.07
+      }
+    ]
+  },
+  "plots": [],
+  "recovery_and_restore": {
+    "benchmark_e2e_recovery_ms": {
+      "count": 67,
+      "max": 31012.008,
+      "mean": 2751.765,
+      "min": 636.254,
+      "p50": 1163.749,
+      "p75": 1552.226,
+      "p90": 2544.824,
+      "p95": 16155.556,
+      "p99": 27918.964
+    },
+    "benchmark_readiness_ms": {
+      "count": 67,
+      "max": 4.029,
+      "mean": 1.957,
+      "min": 0.921,
+      "p50": 2.156,
+      "p75": 2.301,
+      "p90": 2.651,
+      "p95": 2.784,
+      "p99": 3.575
+    },
+    "benchmark_recovery_ms": {
+      "count": 67,
+      "max": 27621.128,
+      "mean": 1263.325,
+      "min": 402.302,
+      "p50": 605.301,
+      "p75": 1003.917,
+      "p90": 1404.56,
+      "p95": 1943.815,
+      "p99": 10846.573
+    },
+    "mixed_source_restores": {
+      "mixed_count": 51,
+      "mixed_pct": 76.12,
+      "source_gap_turns": {
+        "count": 67,
+        "max": 29.0,
+        "mean": 2.896,
+        "min": 0.0,
+        "p50": 2.0,
+        "p75": 4.0,
+        "p90": 6.0,
+        "p95": 6.7,
+        "p99": 16.46
+      },
+      "total_restores": 67
+    },
+    "recovery_total_ms": {
+      "count": 67,
+      "max": 27523.516,
+      "mean": 1156.601,
+      "min": 351.906,
+      "p50": 597.071,
+      "p75": 866.565,
+      "p90": 1349.191,
+      "p95": 1785.525,
+      "p99": 10788.963
+    },
+    "restore_filesystem_ms": {
+      "count": 67,
+      "max": 26188.843,
+      "mean": 864.439,
+      "min": 116.401,
+      "p50": 328.095,
+      "p75": 590.324,
+      "p90": 1033.873,
+      "p95": 1468.192,
+      "p99": 10151.596
+    },
+    "restore_process_ms": {
+      "count": 67,
+      "max": 1369.422,
+      "mean": 212.483,
+      "min": 164.985,
+      "p50": 167.462,
+      "p75": 168.864,
+      "p90": 217.793,
+      "p95": 253.25,
+      "p99": 1302.815
+    },
+    "restore_resolve_manifest_ms": {
+      "count": 67,
+      "max": 20.017,
+      "mean": 2.277,
+      "min": 0.782,
+      "p50": 1.867,
+      "p75": 2.608,
+      "p90": 3.128,
+      "p95": 3.494,
+      "p99": 9.316
+    },
+    "restore_total_ms": {
+      "count": 67,
+      "max": 27460.0,
+      "mean": 1080.128,
+      "min": 286.391,
+      "p50": 522.515,
+      "p75": 796.446,
+      "p90": 1260.931,
+      "p95": 1718.589,
+      "p99": 10727.444
+    }
+  },
+  "scope": {
+    "effective_recovery_rate_pct": 95.52,
+    "excluded_trials": [
+      "constraints-scheduling__qymhLz4",
+      "regex-log__AEanV5S",
+      "regex-log__tXcS3om"
+    ],
+    "passed_trajectories": 64,
+    "real_failure_trajectories": 3,
+    "real_failure_trials": [
+      "build-pmars__oUXMKkP",
+      "build-pov-ray__oqNZo8y",
+      "sqlite-with-gcov__uxijX92"
+    ],
+    "total_trajectories": 67,
+    "unique_tasks": 45
+  }
+}

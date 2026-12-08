@@ -1,0 +1,22 @@
+scenario: fault
+mode: auto
+provider: openai
+agent: terminus
+llm_service: terminus_trace_replay
+task_dataset: /users/IcyLI/workspace/crab-reproduction/results/datasets/exp2_light8_delay02.jsonl
+sandboxes: 8
+iterations: 3
+phase_workers:
+  setup: 4
+  run: 8
+  verification: 2
+executor:
+  checkpoint_workers: 2
+  checkpoint_scheduling_policy: reactive
+  reactive_checkpoint_urgent_quota: 4
+output: /proj/nfv-measurements-PG0/crab/targeted_experiments/exp2_concurrency_scheduling/c8_delay02_reactive/fault.csv
+log_file: /proj/nfv-measurements-PG0/crab/targeted_experiments/exp2_concurrency_scheduling/c8_delay02_reactive/fault.log
+log_level: info
+scenario_options:
+  injection_rate: 0.0
+  first_forced_event_chunk: 2
