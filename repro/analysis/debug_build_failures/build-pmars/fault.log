@@ -1,0 +1,1334 @@
+2026-11-29 08:13:06,674 INFO __main__: ========== benchmark.run start config=/users/IcyLI/workspace/crab-reproduction/repro/configs/debug/fault.debug.build-pmars.yaml scenario=fault mode=auto provider=openai agent=terminus llm_service=terminus_trace_replay sandboxes=1 max_workers=1 phase_workers={'setup': 1, 'run': 1, 'verification': 1} iterations=3 pid=2426655 ==========
+2026-11-29 08:13:06,680 INFO benchmarks.real_host_scenario_base: Selected benchmark network cidr=10.250.1.0/24 bridge_ip=10.250.1.1
+2026-11-29 08:13:07,931 DEBUG crab.interceptor: Started interceptor server: base_url=http://0.0.0.0:39147 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:13:07,933 DEBUG crab.interceptor: Enabled sandbox response gate registry
+2026-11-29 08:13:07,934 INFO crab.system: Started CrabSystem background loops
+2026-11-29 08:13:07,965 INFO integrations.sandboxes.runtime.network: Created benchmark bridge name=acb12687807 bridge_ip=10.250.1.1
+2026-11-29 08:13:08,031 INFO integrations.sandboxes.runtime.network: Allocated benchmark network lease sandbox=fault-0 guest_ip=10.250.1.2 namespace=ts-832dda04
+2026-11-29 08:14:04,051 INFO benchmarks.real_host_scenario_base: Configured shared rootfs reuse sandbox=fault-0 agent=terminus key=f2dbe0d76544284a1bcfe1fd9adabe62 persist=False compose_file=/users/IcyLI/workspace/terminal-bench/original-tasks/build-pmars/docker-compose.yaml service=client
+2026-11-29 08:14:04,052 DEBUG benchmarks.real_host_scenario_base: Shared rootfs reuse recipe sandbox=fault-0 init_dirs=['app', 'dev', 'dev/mqueue', 'dev/pts', 'dev/shm', 'proc', 'run', 'sys', 'tests', 'tmp', 'var', 'work'] copy_paths=[{'source': '/users/IcyLI/workspace/crab-reproduction/.cache/crab/images/b244eeee4f2bec1369056dda519d1d7ade63d4d971cff36a976340353803a4bc/rootfs', 'destination': '/'}, {'source': '/run/systemd/resolve/resolv.conf', 'destination': '/etc/resolv.conf'}, {'source': '/users/IcyLI/workspace/terminal-bench/original-tasks/build-pmars/tests', 'destination': '/tests'}, {'source': '/users/IcyLI/workspace/terminal-bench/original-tasks/build-pmars/run-tests.sh', 'destination': '/tests/run-tests.sh'}]
+2026-11-29 08:14:04,052 INFO benchmarks.real_host_scenario_base: Benchmark preparing runtime sandbox=fault-0 phase=setup
+2026-11-29 08:14:04,053 INFO crab.runtime.runc: Preparing runtime launch sandbox=fault-0 bundle_path=/tmp/crab_scenario_bench_xjp927bh/bundles/fault-0 rootfs_path=/tmp/crab_scenario_bench_xjp927bh/bundles/fault-0/rootfs dataset=crabbench3573de02ca/crab/fault-0
+2026-11-29 08:14:06,608 INFO crab.runtime.runc: Prepared runtime launch sandbox=fault-0 bundle_path=/tmp/crab_scenario_bench_xjp927bh/bundles/fault-0 rootfs_path=/tmp/crab_scenario_bench_xjp927bh/bundles/fault-0/rootfs dataset=crabbench3573de02ca/crab/fault-0
+2026-11-29 08:14:06,609 INFO benchmarks.real_host_scenario_base: Benchmark prepared runtime sandbox=fault-0 phase=setup
+2026-11-29 08:14:06,614 INFO benchmarks.real_host_scenario_base: Benchmark runtime already prepared sandbox=fault-0
+2026-11-29 08:14:06,614 INFO benchmarks.real_host_scenario_base: Benchmark launching prepared runtime sandbox=fault-0 phase=run
+2026-11-29 08:14:06,616 DEBUG crab.remote_inspector: pending a sandbox reset for sandbox=fault-0
+2026-11-29 08:14:06,616 INFO crab.runtime.runc: Skipping runtime launch preparation sandbox=fault-0 bundle_path=/tmp/crab_scenario_bench_xjp927bh/bundles/fault-0 dataset=crabbench3573de02ca/crab/fault-0 reason=already_prepared
+2026-11-29 08:14:06,616 INFO crab.runtime.runc: Launching prepared runtime sandbox=fault-0 bundle_path=/tmp/crab_scenario_bench_xjp927bh/bundles/fault-0 dataset=crabbench3573de02ca/crab/fault-0
+2026-11-29 08:14:06,672 INFO crab.runtime.runc: Launched runtime sandbox=fault-0 bundle_path=/tmp/crab_scenario_bench_xjp927bh/bundles/fault-0 rootfs_path=/tmp/crab_scenario_bench_xjp927bh/bundles/fault-0/rootfs dataset=crabbench3573de02ca/crab/fault-0
+2026-11-29 08:14:06,673 INFO benchmarks.real_host_scenario_base: Benchmark launched prepared runtime sandbox=fault-0 phase=run
+2026-11-29 08:14:06,680 INFO integrations.agents.terminus: Starting terminus task sandbox=fault-0 timeout_s=900.0
+2026-11-29 08:14:06,784 DEBUG crab.interceptor: Intercepting request start: request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4 sandbox_id=fault-0 provider=openai path=/v1/chat/completions client_host=128.110.96.58 body_bytes=3760
+2026-11-29 08:14:06,785 DEBUG crab.interceptor: Marked request start: sandbox_id=fault-0 request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4 provider=openai active=1 total=1
+2026-11-29 08:14:06,785 DEBUG crab.interceptor: Armed response gate: sandbox_id=fault-0 request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4 generation=1
+2026-11-29 08:14:06,786 DEBUG crab.system: DIAG.coord.check.find_pending sandbox=fault-0 request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4 found=1
+2026-11-29 08:14:06,786 DEBUG crab.system: DIAG.monitor.request_start sandbox=fault-0 request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4 should_coord=True
+2026-11-29 08:14:06,786 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=True
+2026-11-29 08:14:06,786 INFO crab.system: DIAG.coord.dispatch.submitted sandbox=fault-0
+2026-11-29 08:14:06,786 DEBUG crab.interceptor: Forwarding request upstream: path=/v1/chat/completions header_count=7 payload_bytes=3760 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:14:06,787 DEBUG crab.system: DIAG.coord.loop.execute sandbox=fault-0 iter=1 request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4 generation=1
+2026-11-29 08:14:06,787 DEBUG crab.scheduler: Querying scheduler for sandbox fault-0
+2026-11-29 08:14:06,787 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:14:06,789 DEBUG crab.interceptor: Received upstream response: path=/v1/chat/completions status_code=200 response_bytes=843
+2026-11-29 08:14:06,791 DEBUG crab.interceptor: Intercepting request complete: request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4 sandbox_id=fault-0 status_code=200 response_bytes=843
+2026-11-29 08:14:06,791 DEBUG crab.interceptor: Intercepted request response of request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4: (200, [('Server', 'BaseHTTP/0.6 Python/3.12.3'), ('Date', 'Sun, 29 Nov 2026 15:14:06 GMT'), ('Content-Type', 'application/json'), ('Content-Length', '843'), ('Connection', 'close')], b'{"id":"chatcmpl-terminus-b80a3fc23a2e4567a26953ef607f1901","object":"chat.completion","created":1795965246,"model":"anthropic/claude-opus-4-6","choices":[{"index":0,"message":{"role":"assistant","content":"{\\"analysis\\": \\"Starting fresh. I need to build pMARS from Debian source packages without X11 support and install the binary to /usr/local/bin/pmars.\\", \\"plan\\": \\"1. Install necessary build tools and download the Debian source package for pmars.\\\\n2. Extract the source to /app.\\\\n3. Build without X11 support.\\\\n4. Install the binary to /usr/local/bin/pmars.\\\\n5. Test with the provided command.\\", \\"commands\\": [{\\"keystrokes\\": \\"apt-get update && apt-get install -y build-essential dpkg-dev\\\\n\\", \\"duration\\": 15.0}]}"},"finish_reason":"stop"}],"usage":{"prompt_tokens":0,"completion_tokens":0,"total_tokens":0},"trace_index":0}')
+2026-11-29 08:14:06,791 DEBUG crab.interceptor: Waiting for response gate release: sandbox_id=fault-0 generation=1 timeout=None
+2026-11-29 08:14:06,844 INFO crab.scheduler: Scheduler evaluated sandbox fault-0 with policy=fault-tolerance should_checkpoint=True reason=no_previous_checkpoint observed_process_changed=False observed_filesystem_changed=False checkpoint_process=True checkpoint_filesystem=True leave_running=True is_incremental_process=False parent_process_checkpoint=None
+2026-11-29 08:14:06,845 INFO crab.scheduler: Scheduler selected checkpoint for sandbox fault-0 reason=no_previous_checkpoint observed_process_changed=False observed_filesystem_changed=False checkpoint_process=True checkpoint_filesystem=True leave_running=True
+2026-11-29 08:14:06,847 INFO crab.system: Checkpoint captured live request sandbox=fault-0 request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4 generation=1 group_kind=None group_id=None
+2026-11-29 08:14:06,847 DEBUG crab.executor: Updated job record job_id=job-40df5614c673 type=checkpoint status=pending
+2026-11-29 08:14:06,847 INFO crab.executor: Queued checkpoint job job-40df5614c673 for sandbox fault-0
+2026-11-29 08:14:06,848 DEBUG crab.executor: Updated job record job_id=job-40df5614c673 type=checkpoint status=running
+2026-11-29 08:14:06,848 INFO crab.executor: Starting checkpoint job job-40df5614c673 for sandbox fault-0 queue_class=fifo
+2026-11-29 08:14:06,848 DEBUG crab.executor: Running checkpoint job job-40df5614c673 attempt=1
+2026-11-29 08:14:06,897 INFO crab.workers.composite: Starting composite checkpoint for job job-40df5614c673 sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:14:06,898 DEBUG crab.workers.process: Running process checkpoint worker for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 runtime=runc
+2026-11-29 08:14:06,899 DEBUG crab.workers.filesystem: Running filesystem checkpoint worker for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 runtime=runc
+2026-11-29 08:14:07,023 DEBUG crab.workers.filesystem: Filesystem checkpoint worker finished for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 executed=True
+2026-11-29 08:14:07,095 DEBUG crab.workers.process: Process checkpoint worker finished for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 executed=True process_kind=full artifacts=1
+2026-11-29 08:14:07,097 DEBUG crab.storage.local: Stored artifact process_checkpoint.json for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 at /tmp/crab_scenario_bench_xjp927bh/storage/artifacts/fault-0/ckpt-33e12c4e8c52/process/process_checkpoint.json (1228 bytes)
+2026-11-29 08:14:07,097 DEBUG crab.storage.local: Stored artifact filesystem_checkpoint.json for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 at /tmp/crab_scenario_bench_xjp927bh/storage/artifacts/fault-0/ckpt-33e12c4e8c52/filesystem/filesystem_checkpoint.json (828 bytes)
+2026-11-29 08:14:07,097 DEBUG crab.workers.composite: Stored 2 artifacts for job job-40df5614c673 sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:14:07,098 DEBUG crab.storage.local: Stored manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 at /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:14:07,100 INFO crab.workers.composite: Composite checkpoint succeeded for job job-40df5614c673 sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:14:07,100 DEBUG crab.executor: Updated job record job_id=job-40df5614c673 type=checkpoint status=succeeded
+2026-11-29 08:14:07,100 INFO crab.executor: Finished checkpoint job job-40df5614c673 for sandbox fault-0 with status=succeeded checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:14:07,101 DEBUG crab.scheduler: Recorded last checkpoint time for sandbox fault-0 at 2026-11-29T15:14:07.100122+00:00
+2026-11-29 08:14:07,101 DEBUG crab.scheduler: Recorded process checkpoint sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 incremental=False chain_length=0
+2026-11-29 08:14:07,101 INFO crab.scheduler: Marked checkpoint complete for sandbox fault-0 at 2026-11-29T15:14:07.100122+00:00 process=ckpt-33e12c4e8c52 incremental=False
+2026-11-29 08:14:07,111 DEBUG crab.storage.local: Listed 1 checkpoints for sandbox=fault-0
+2026-11-29 08:14:07,112 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:14:07,150 DEBUG crab.interceptor: Released pending response gate: sandbox_id=fault-0 request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4 generation=1
+2026-11-29 08:14:07,150 DEBUG crab.interceptor: Finished waiting for response gate: sandbox_id=fault-0 generation=1 released=True
+2026-11-29 08:14:07,150 INFO crab.system: DIAG.coord.loop.exit sandbox=fault-0 iters=1 redispatched=False
+2026-11-29 08:14:07,151 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=False
+2026-11-29 08:14:07,152 DEBUG crab.interceptor: Marked request end: sandbox_id=fault-0 request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4 provider=openai active=0 completed=1
+2026-11-29 08:14:07,152 DEBUG crab.system: DIAG.monitor.event sandbox=fault-0 event_type=request_end request_id=99ff5ff9-ea7d-48c8-96d5-f85de5ea54f4
+2026-11-29 08:14:22,226 DEBUG crab.interceptor: Intercepting request start: request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d sandbox_id=fault-0 provider=openai path=/v1/chat/completions client_host=128.110.96.58 body_bytes=4357
+2026-11-29 08:14:22,227 DEBUG crab.interceptor: Marked request start: sandbox_id=fault-0 request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d provider=openai active=1 total=2
+2026-11-29 08:14:22,227 DEBUG crab.interceptor: Armed response gate: sandbox_id=fault-0 request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d generation=2
+2026-11-29 08:14:22,227 DEBUG crab.system: DIAG.coord.check.find_pending sandbox=fault-0 request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d found=2
+2026-11-29 08:14:22,228 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=True
+2026-11-29 08:14:22,228 DEBUG crab.system: DIAG.monitor.request_start sandbox=fault-0 request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d should_coord=True
+2026-11-29 08:14:22,228 DEBUG crab.interceptor: Forwarding request upstream: path=/v1/chat/completions header_count=7 payload_bytes=4357 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:14:22,228 INFO crab.system: DIAG.coord.dispatch.submitted sandbox=fault-0
+2026-11-29 08:14:22,229 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:14:22,229 DEBUG crab.system: DIAG.coord.loop.execute sandbox=fault-0 iter=1 request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d generation=2
+2026-11-29 08:14:22,229 DEBUG crab.scheduler: Querying scheduler for sandbox fault-0
+2026-11-29 08:14:22,231 DEBUG crab.interceptor: Received upstream response: path=/v1/chat/completions status_code=200 response_bytes=706
+2026-11-29 08:14:22,233 DEBUG crab.interceptor: Intercepting request complete: request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d sandbox_id=fault-0 status_code=200 response_bytes=706
+2026-11-29 08:14:22,233 DEBUG crab.interceptor: Intercepted request response of request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d: (200, [('Server', 'BaseHTTP/0.6 Python/3.12.3'), ('Date', 'Sun, 29 Nov 2026 15:14:22 GMT'), ('Content-Type', 'application/json'), ('Content-Length', '706'), ('Connection', 'close')], b'{"id":"chatcmpl-terminus-64e755b9fa8b49b091d1a181a2f294ad","object":"chat.completion","created":1795965262,"model":"anthropic/claude-opus-4-6","choices":[{"index":0,"message":{"role":"assistant","content":"{\\"analysis\\": \\"Build tools are installed. Now I need to get the pMARS source from Debian packages.\\", \\"plan\\": \\"1. Enable deb-src repositories and download the pmars source package.\\\\n2. Extract it to /app and build without X11.\\\\n3. Install binary to /usr/local/bin/pmars.\\", \\"commands\\": [{\\"keystrokes\\": \\"grep -r \'deb \' /etc/apt/sources.list* | head -5\\\\n\\", \\"duration\\": 0.5}]}"},"finish_reason":"stop"}],"usage":{"prompt_tokens":0,"completion_tokens":0,"total_tokens":0},"trace_index":1}')
+2026-11-29 08:14:22,233 DEBUG crab.interceptor: Waiting for response gate release: sandbox_id=fault-0 generation=2 timeout=None
+2026-11-29 08:14:22,293 INFO crab.scheduler: Scheduler evaluated sandbox fault-0 with policy=fault-tolerance should_checkpoint=True reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True is_incremental_process=False parent_process_checkpoint=None
+2026-11-29 08:14:22,293 INFO crab.scheduler: Scheduler selected checkpoint for sandbox fault-0 reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True
+2026-11-29 08:14:22,295 INFO crab.system: Checkpoint captured live request sandbox=fault-0 request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d generation=2 group_kind=None group_id=None
+2026-11-29 08:14:22,295 DEBUG crab.executor: Updated job record job_id=job-7e5595a8350c type=checkpoint status=pending
+2026-11-29 08:14:22,295 INFO crab.executor: Queued checkpoint job job-7e5595a8350c for sandbox fault-0
+2026-11-29 08:14:22,296 DEBUG crab.executor: Updated job record job_id=job-7e5595a8350c type=checkpoint status=running
+2026-11-29 08:14:22,296 INFO crab.executor: Starting checkpoint job job-7e5595a8350c for sandbox fault-0 queue_class=fifo
+2026-11-29 08:14:22,296 DEBUG crab.executor: Running checkpoint job job-7e5595a8350c attempt=1
+2026-11-29 08:14:22,337 INFO crab.workers.composite: Starting composite checkpoint for job job-7e5595a8350c sandbox=fault-0 checkpoint=ckpt-4bab2a313e18
+2026-11-29 08:14:22,338 DEBUG crab.workers.process: Running process checkpoint worker for sandbox=fault-0 checkpoint=ckpt-4bab2a313e18 runtime=runc
+2026-11-29 08:14:22,338 DEBUG crab.workers.filesystem: Running filesystem checkpoint worker for sandbox=fault-0 checkpoint=ckpt-4bab2a313e18 runtime=runc
+2026-11-29 08:14:22,451 ERROR crab.runtime.runc: Runtime command failed rc=1 command=runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4bab2a313e18/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4bab2a313e18/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0 stdout= stderr=time="2026-11-29T08:14:22-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4bab2a313e18/work/dump.log\""
+time="2026-11-29T08:14:22-07:00" level=warning msg="338:(00.037173) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:14:22-07:00" level=warning msg="339:(00.037190) Found regular file mapping, OK"
+time="2026-11-29T08:14:22-07:00" level=warning msg="340:(00.037234) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:14:22-07:00" level=warning msg="341:(00.037240) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:14:22-07:00" level=warning msg="342:(00.037243) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:14:22-07:00" level=warning msg="343:(00.037246) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:14:22-07:00" level=warning msg="344:(00.037259) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:14:22-07:00" level=warning msg=...
+time="2026-11-29T08:14:22-07:00" level=warning msg="349:(00.088440) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:14:22-07:00" level=warning msg="350:(00.088449) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:14:22-07:00" level=warning msg="351:(00.088456) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:14:22-07:00" level=warning msg="352:(00.088479) \tUnseizing 2431113 into 1"
+time="2026-11-29T08:14:22-07:00" level=warning msg="353:(00.088486) \tUnseizing 2431278 into 1"
+time="2026-11-29T08:14:22-07:00" level=warning msg="354:(00.088526) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:14:22-07:00" level=warning msg=---
+time="2026-11-29T08:14:22-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:14:22,452 ERROR crab.executor: Checkpoint job job-7e5595a8350c failed with an unhandled exception on attempt 1
+Traceback (most recent call last):
+  File "/users/IcyLI/workspace/crab-reproduction/crab/executor.py", line 461, in _execute_checkpoint
+    last_result = self._checkpoint_worker.checkpoint(job)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 304, in checkpoint
+    process_step, process_duration_ms = process_future.result()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 680, in _timed_checkpoint_process
+    result = self._process_worker.checkpoint(job, checkpoint_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/process.py", line 71, in checkpoint
+    status = runtime.checkpoint_process(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 1187, in checkpoint_process
+    status = self._run_status(
+             ^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2122, in _run_status
+    result = self._run_command(
+             ^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2215, in _run_command
+    raise RuntimeError(
+RuntimeError: command failed (1): runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4bab2a313e18/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4bab2a313e18/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0
+stdout: 
+stderr: time="2026-11-29T08:14:22-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4bab2a313e18/work/dump.log\""
+time="2026-11-29T08:14:22-07:00" level=warning msg="338:(00.037173) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:14:22-07:00" level=warning msg="339:(00.037190) Found regular file mapping, OK"
+time="2026-11-29T08:14:22-07:00" level=warning msg="340:(00.037234) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:14:22-07:00" level=warning msg="341:(00.037240) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:14:22-07:00" level=warning msg="342:(00.037243) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:14:22-07:00" level=warning msg="343:(00.037246) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:14:22-07:00" level=warning msg="344:(00.037259) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:14:22-07:00" level=warning msg=...
+time="2026-11-29T08:14:22-07:00" level=warning msg="349:(00.088440) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:14:22-07:00" level=warning msg="350:(00.088449) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:14:22-07:00" level=warning msg="351:(00.088456) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:14:22-07:00" level=warning msg="352:(00.088479) \tUnseizing 2431113 into 1"
+time="2026-11-29T08:14:22-07:00" level=warning msg="353:(00.088486) \tUnseizing 2431278 into 1"
+time="2026-11-29T08:14:22-07:00" level=warning msg="354:(00.088526) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:14:22-07:00" level=warning msg=---
+time="2026-11-29T08:14:22-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:14:22,457 DEBUG crab.executor: Updated job record job_id=job-7e5595a8350c type=checkpoint status=failed
+2026-11-29 08:14:22,458 ERROR crab.executor: Finished checkpoint job job-7e5595a8350c for sandbox fault-0 with status=failed checkpoint=failed-7b42ca72b0e2
+2026-11-29 08:14:22,480 DEBUG crab.workers.filesystem: Filesystem checkpoint worker finished for sandbox=fault-0 checkpoint=ckpt-4bab2a313e18 executed=True
+2026-11-29 08:14:22,521 DEBUG crab.interceptor: Released pending response gate: sandbox_id=fault-0 request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d generation=2
+2026-11-29 08:14:22,521 DEBUG crab.interceptor: Finished waiting for response gate: sandbox_id=fault-0 generation=2 released=True
+2026-11-29 08:14:22,522 INFO crab.system: DIAG.coord.loop.exit sandbox=fault-0 iters=1 redispatched=False
+2026-11-29 08:14:22,522 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=False
+2026-11-29 08:14:22,523 DEBUG crab.interceptor: Marked request end: sandbox_id=fault-0 request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d provider=openai active=0 completed=2
+2026-11-29 08:14:22,523 DEBUG crab.system: DIAG.monitor.event sandbox=fault-0 event_type=request_end request_id=ea1eff3d-ba92-48a9-8101-2d0e1f0d222d
+2026-11-29 08:15:10,541 DEBUG crab.interceptor: Intercepting request start: request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421 sandbox_id=fault-0 provider=openai path=/v1/chat/completions client_host=128.110.96.58 body_bytes=4817
+2026-11-29 08:15:10,543 DEBUG crab.interceptor: Marked request start: sandbox_id=fault-0 request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421 provider=openai active=1 total=3
+2026-11-29 08:15:10,543 DEBUG crab.interceptor: Armed response gate: sandbox_id=fault-0 request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421 generation=3
+2026-11-29 08:15:10,543 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=True
+2026-11-29 08:15:10,543 DEBUG crab.interceptor: Forwarding request upstream: path=/v1/chat/completions header_count=7 payload_bytes=4817 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:15:10,544 DEBUG crab.system: DIAG.coord.check.find_pending sandbox=fault-0 request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421 found=3
+2026-11-29 08:15:10,544 DEBUG crab.system: DIAG.monitor.request_start sandbox=fault-0 request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421 should_coord=True
+2026-11-29 08:15:10,545 INFO crab.system: DIAG.coord.dispatch.submitted sandbox=fault-0
+2026-11-29 08:15:10,545 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:10,545 DEBUG crab.system: DIAG.coord.loop.execute sandbox=fault-0 iter=1 request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421 generation=3
+2026-11-29 08:15:10,546 DEBUG crab.scheduler: Querying scheduler for sandbox fault-0
+2026-11-29 08:15:10,548 DEBUG crab.interceptor: Received upstream response: path=/v1/chat/completions status_code=200 response_bytes=807
+2026-11-29 08:15:10,548 DEBUG crab.interceptor: Intercepting request complete: request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421 sandbox_id=fault-0 status_code=200 response_bytes=807
+2026-11-29 08:15:10,548 DEBUG crab.interceptor: Intercepted request response of request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421: (200, [('Server', 'BaseHTTP/0.6 Python/3.12.3'), ('Date', 'Sun, 29 Nov 2026 15:15:10 GMT'), ('Content-Type', 'application/json'), ('Content-Length', '807'), ('Connection', 'close')], b'{"id":"chatcmpl-terminus-4d76526bfc7545e6a62fd8aa293f91ca","object":"chat.completion","created":1795965310,"model":"anthropic/claude-opus-4-6","choices":[{"index":0,"message":{"role":"assistant","content":"{\\"analysis\\": \\"No apt sources found in the traditional location. Let me check for the newer DEB822 format or other source configurations.\\", \\"plan\\": \\"Check for sources in /etc/apt/sources.list.d/ and then add a deb-src line, or directly download the .dsc and source tarball from Debian mirrors.\\", \\"commands\\": [{\\"keystrokes\\": \\"cat /etc/apt/sources.list.d/*.sources 2>/dev/null || cat /etc/apt/sources.list.d/*.list 2>/dev/null || echo \'no sources found\'\\\\n\\", \\"duration\\": 0.5}]}"},"finish_reason":"stop"}],"usage":{"prompt_tokens":0,"completion_tokens":0,"total_tokens":0},"trace_index":2}')
+2026-11-29 08:15:10,549 DEBUG crab.interceptor: Waiting for response gate release: sandbox_id=fault-0 generation=3 timeout=None
+2026-11-29 08:15:10,730 INFO crab.scheduler: Scheduler evaluated sandbox fault-0 with policy=fault-tolerance should_checkpoint=True reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True is_incremental_process=False parent_process_checkpoint=None
+2026-11-29 08:15:10,730 INFO crab.scheduler: Scheduler selected checkpoint for sandbox fault-0 reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True
+2026-11-29 08:15:10,733 INFO crab.system: Checkpoint captured live request sandbox=fault-0 request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421 generation=3 group_kind=None group_id=None
+2026-11-29 08:15:10,733 DEBUG crab.executor: Updated job record job_id=job-047a8b4de14a type=checkpoint status=pending
+2026-11-29 08:15:10,733 INFO crab.executor: Queued checkpoint job job-047a8b4de14a for sandbox fault-0
+2026-11-29 08:15:10,734 DEBUG crab.executor: Updated job record job_id=job-047a8b4de14a type=checkpoint status=running
+2026-11-29 08:15:10,734 INFO crab.executor: Starting checkpoint job job-047a8b4de14a for sandbox fault-0 queue_class=fifo
+2026-11-29 08:15:10,734 DEBUG crab.executor: Running checkpoint job job-047a8b4de14a attempt=1
+2026-11-29 08:15:10,879 INFO crab.workers.composite: Starting composite checkpoint for job job-047a8b4de14a sandbox=fault-0 checkpoint=ckpt-ca67c935b735
+2026-11-29 08:15:10,880 DEBUG crab.workers.process: Running process checkpoint worker for sandbox=fault-0 checkpoint=ckpt-ca67c935b735 runtime=runc
+2026-11-29 08:15:10,880 DEBUG crab.workers.filesystem: Running filesystem checkpoint worker for sandbox=fault-0 checkpoint=ckpt-ca67c935b735 runtime=runc
+2026-11-29 08:15:11,004 ERROR crab.runtime.runc: Runtime command failed rc=1 command=runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-ca67c935b735/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-ca67c935b735/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0 stdout= stderr=time="2026-11-29T08:15:11-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-ca67c935b735/work/dump.log\""
+time="2026-11-29T08:15:11-07:00" level=warning msg="324:(00.037039) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:11-07:00" level=warning msg="325:(00.037057) Found regular file mapping, OK"
+time="2026-11-29T08:15:11-07:00" level=warning msg="326:(00.037095) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:11-07:00" level=warning msg="327:(00.037101) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:11-07:00" level=warning msg="328:(00.037104) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:11-07:00" level=warning msg="329:(00.037108) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:11-07:00" level=warning msg="330:(00.037125) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:11-07:00" level=warning msg=...
+time="2026-11-29T08:15:11-07:00" level=warning msg="333:(00.037217) \tRPC"
+time="2026-11-29T08:15:11-07:00" level=warning msg="334:(00.095672) Unfreezing tasks into 1"
+time="2026-11-29T08:15:11-07:00" level=warning msg="335:(00.095687) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:11-07:00" level=warning msg="336:(00.095697) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:11-07:00" level=warning msg="337:(00.095703) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:11-07:00" level=warning msg="338:(00.095748) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:11-07:00" level=warning msg=---
+time="2026-11-29T08:15:11-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:11,004 ERROR crab.executor: Checkpoint job job-047a8b4de14a failed with an unhandled exception on attempt 1
+Traceback (most recent call last):
+  File "/users/IcyLI/workspace/crab-reproduction/crab/executor.py", line 461, in _execute_checkpoint
+    last_result = self._checkpoint_worker.checkpoint(job)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 304, in checkpoint
+    process_step, process_duration_ms = process_future.result()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 680, in _timed_checkpoint_process
+    result = self._process_worker.checkpoint(job, checkpoint_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/process.py", line 71, in checkpoint
+    status = runtime.checkpoint_process(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 1187, in checkpoint_process
+    status = self._run_status(
+             ^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2122, in _run_status
+    result = self._run_command(
+             ^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2215, in _run_command
+    raise RuntimeError(
+RuntimeError: command failed (1): runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-ca67c935b735/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-ca67c935b735/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0
+stdout: 
+stderr: time="2026-11-29T08:15:11-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-ca67c935b735/work/dump.log\""
+time="2026-11-29T08:15:11-07:00" level=warning msg="324:(00.037039) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:11-07:00" level=warning msg="325:(00.037057) Found regular file mapping, OK"
+time="2026-11-29T08:15:11-07:00" level=warning msg="326:(00.037095) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:11-07:00" level=warning msg="327:(00.037101) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:11-07:00" level=warning msg="328:(00.037104) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:11-07:00" level=warning msg="329:(00.037108) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:11-07:00" level=warning msg="330:(00.037125) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:11-07:00" level=warning msg=...
+time="2026-11-29T08:15:11-07:00" level=warning msg="333:(00.037217) \tRPC"
+time="2026-11-29T08:15:11-07:00" level=warning msg="334:(00.095672) Unfreezing tasks into 1"
+time="2026-11-29T08:15:11-07:00" level=warning msg="335:(00.095687) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:11-07:00" level=warning msg="336:(00.095697) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:11-07:00" level=warning msg="337:(00.095703) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:11-07:00" level=warning msg="338:(00.095748) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:11-07:00" level=warning msg=---
+time="2026-11-29T08:15:11-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:11,007 DEBUG crab.executor: Updated job record job_id=job-047a8b4de14a type=checkpoint status=failed
+2026-11-29 08:15:11,009 ERROR crab.executor: Finished checkpoint job job-047a8b4de14a for sandbox fault-0 with status=failed checkpoint=failed-2c8926fe26e3
+2026-11-29 08:15:11,020 DEBUG crab.workers.filesystem: Filesystem checkpoint worker finished for sandbox=fault-0 checkpoint=ckpt-ca67c935b735 executed=True
+2026-11-29 08:15:11,046 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:11,162 DEBUG crab.interceptor: Released pending response gate: sandbox_id=fault-0 request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421 generation=3
+2026-11-29 08:15:11,162 INFO crab.system: DIAG.coord.loop.exit sandbox=fault-0 iters=1 redispatched=False
+2026-11-29 08:15:11,162 DEBUG crab.interceptor: Finished waiting for response gate: sandbox_id=fault-0 generation=3 released=True
+2026-11-29 08:15:11,163 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=False
+2026-11-29 08:15:11,163 DEBUG crab.interceptor: Marked request end: sandbox_id=fault-0 request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421 provider=openai active=0 completed=3
+2026-11-29 08:15:11,163 DEBUG crab.system: DIAG.monitor.event sandbox=fault-0 event_type=request_end request_id=9eb5b94f-2431-4a52-bc2e-dd3d6c59d421
+2026-11-29 08:15:11,760 DEBUG crab.interceptor: Intercepting request start: request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9 sandbox_id=fault-0 provider=openai path=/v1/chat/completions client_host=128.110.96.58 body_bytes=5378
+2026-11-29 08:15:11,760 DEBUG crab.interceptor: Marked request start: sandbox_id=fault-0 request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9 provider=openai active=1 total=4
+2026-11-29 08:15:11,760 DEBUG crab.interceptor: Armed response gate: sandbox_id=fault-0 request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9 generation=4
+2026-11-29 08:15:11,760 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=True
+2026-11-29 08:15:11,761 DEBUG crab.interceptor: Forwarding request upstream: path=/v1/chat/completions header_count=7 payload_bytes=5378 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:15:11,761 DEBUG crab.system: DIAG.coord.check.find_pending sandbox=fault-0 request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9 found=4
+2026-11-29 08:15:11,761 DEBUG crab.system: DIAG.monitor.request_start sandbox=fault-0 request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9 should_coord=True
+2026-11-29 08:15:11,762 INFO crab.system: DIAG.coord.dispatch.submitted sandbox=fault-0
+2026-11-29 08:15:11,762 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:11,763 DEBUG crab.system: DIAG.coord.loop.execute sandbox=fault-0 iter=1 request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9 generation=4
+2026-11-29 08:15:11,763 DEBUG crab.scheduler: Querying scheduler for sandbox fault-0
+2026-11-29 08:15:11,765 DEBUG crab.interceptor: Received upstream response: path=/v1/chat/completions status_code=200 response_bytes=801
+2026-11-29 08:15:11,766 DEBUG crab.interceptor: Intercepting request complete: request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9 sandbox_id=fault-0 status_code=200 response_bytes=801
+2026-11-29 08:15:11,767 DEBUG crab.interceptor: Intercepted request response of request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9: (200, [('Server', 'BaseHTTP/0.6 Python/3.12.3'), ('Date', 'Sun, 29 Nov 2026 15:15:11 GMT'), ('Content-Type', 'application/json'), ('Content-Length', '801'), ('Connection', 'close')], b'{"id":"chatcmpl-terminus-4b7937688342474594e89b16cbf11b1e","object":"chat.completion","created":1795965311,"model":"anthropic/claude-opus-4-6","choices":[{"index":0,"message":{"role":"assistant","content":"{\\"analysis\\": \\"Found the Debian sources configuration in DEB822 format. I need to add \'deb-src\' to the Types line to enable source package downloads.\\", \\"plan\\": \\"1. Modify the sources file to add deb-src type.\\\\n2. Update apt and download pmars source.\\\\n3. Build and install.\\", \\"commands\\": [{\\"keystrokes\\": \\"sed -i \'s/^Types: deb$/Types: deb deb-src/\' /etc/apt/sources.list.d/*.sources\\\\n\\", \\"duration\\": 0.1}, {\\"keystrokes\\": \\"apt-get update\\\\n\\", \\"duration\\": 10.0}]}"},"finish_reason":"stop"}],"usage":{"prompt_tokens":0,"completion_tokens":0,"total_tokens":0},"trace_index":3}')
+2026-11-29 08:15:11,767 DEBUG crab.interceptor: Waiting for response gate release: sandbox_id=fault-0 generation=4 timeout=None
+2026-11-29 08:15:11,925 INFO crab.scheduler: Scheduler evaluated sandbox fault-0 with policy=fault-tolerance should_checkpoint=True reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True is_incremental_process=False parent_process_checkpoint=None
+2026-11-29 08:15:11,926 INFO crab.scheduler: Scheduler selected checkpoint for sandbox fault-0 reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True
+2026-11-29 08:15:11,929 INFO crab.system: Checkpoint captured live request sandbox=fault-0 request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9 generation=4 group_kind=None group_id=None
+2026-11-29 08:15:11,929 DEBUG crab.executor: Updated job record job_id=job-4156438d8076 type=checkpoint status=pending
+2026-11-29 08:15:11,929 INFO crab.executor: Queued checkpoint job job-4156438d8076 for sandbox fault-0
+2026-11-29 08:15:11,930 DEBUG crab.executor: Updated job record job_id=job-4156438d8076 type=checkpoint status=running
+2026-11-29 08:15:11,930 INFO crab.executor: Starting checkpoint job job-4156438d8076 for sandbox fault-0 queue_class=fifo
+2026-11-29 08:15:11,931 DEBUG crab.executor: Running checkpoint job job-4156438d8076 attempt=1
+2026-11-29 08:15:12,080 INFO crab.workers.composite: Starting composite checkpoint for job job-4156438d8076 sandbox=fault-0 checkpoint=ckpt-fbd0670387ea
+2026-11-29 08:15:12,081 DEBUG crab.workers.process: Running process checkpoint worker for sandbox=fault-0 checkpoint=ckpt-fbd0670387ea runtime=runc
+2026-11-29 08:15:12,081 DEBUG crab.workers.filesystem: Running filesystem checkpoint worker for sandbox=fault-0 checkpoint=ckpt-fbd0670387ea runtime=runc
+2026-11-29 08:15:12,197 ERROR crab.runtime.runc: Runtime command failed rc=1 command=runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-fbd0670387ea/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-fbd0670387ea/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0 stdout= stderr=time="2026-11-29T08:15:12-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-fbd0670387ea/work/dump.log\""
+time="2026-11-29T08:15:12-07:00" level=warning msg="324:(00.038802) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:12-07:00" level=warning msg="325:(00.038832) Found regular file mapping, OK"
+time="2026-11-29T08:15:12-07:00" level=warning msg="326:(00.038875) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:12-07:00" level=warning msg="327:(00.038881) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:12-07:00" level=warning msg="328:(00.038885) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:12-07:00" level=warning msg="329:(00.038888) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:12-07:00" level=warning msg="330:(00.038906) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:12-07:00" level=warning msg=...
+time="2026-11-29T08:15:12-07:00" level=warning msg="333:(00.039000) \tRPC"
+time="2026-11-29T08:15:12-07:00" level=warning msg="334:(00.088211) Unfreezing tasks into 1"
+time="2026-11-29T08:15:12-07:00" level=warning msg="335:(00.088226) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:12-07:00" level=warning msg="336:(00.088237) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:12-07:00" level=warning msg="337:(00.088248) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:12-07:00" level=warning msg="338:(00.088291) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:12-07:00" level=warning msg=---
+time="2026-11-29T08:15:12-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:12,198 ERROR crab.executor: Checkpoint job job-4156438d8076 failed with an unhandled exception on attempt 1
+Traceback (most recent call last):
+  File "/users/IcyLI/workspace/crab-reproduction/crab/executor.py", line 461, in _execute_checkpoint
+    last_result = self._checkpoint_worker.checkpoint(job)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 304, in checkpoint
+    process_step, process_duration_ms = process_future.result()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 680, in _timed_checkpoint_process
+    result = self._process_worker.checkpoint(job, checkpoint_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/process.py", line 71, in checkpoint
+    status = runtime.checkpoint_process(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 1187, in checkpoint_process
+    status = self._run_status(
+             ^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2122, in _run_status
+    result = self._run_command(
+             ^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2215, in _run_command
+    raise RuntimeError(
+RuntimeError: command failed (1): runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-fbd0670387ea/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-fbd0670387ea/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0
+stdout: 
+stderr: time="2026-11-29T08:15:12-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-fbd0670387ea/work/dump.log\""
+time="2026-11-29T08:15:12-07:00" level=warning msg="324:(00.038802) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:12-07:00" level=warning msg="325:(00.038832) Found regular file mapping, OK"
+time="2026-11-29T08:15:12-07:00" level=warning msg="326:(00.038875) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:12-07:00" level=warning msg="327:(00.038881) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:12-07:00" level=warning msg="328:(00.038885) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:12-07:00" level=warning msg="329:(00.038888) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:12-07:00" level=warning msg="330:(00.038906) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:12-07:00" level=warning msg=...
+time="2026-11-29T08:15:12-07:00" level=warning msg="333:(00.039000) \tRPC"
+time="2026-11-29T08:15:12-07:00" level=warning msg="334:(00.088211) Unfreezing tasks into 1"
+time="2026-11-29T08:15:12-07:00" level=warning msg="335:(00.088226) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:12-07:00" level=warning msg="336:(00.088237) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:12-07:00" level=warning msg="337:(00.088248) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:12-07:00" level=warning msg="338:(00.088291) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:12-07:00" level=warning msg=---
+time="2026-11-29T08:15:12-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:12,200 DEBUG crab.executor: Updated job record job_id=job-4156438d8076 type=checkpoint status=failed
+2026-11-29 08:15:12,201 ERROR crab.executor: Finished checkpoint job job-4156438d8076 for sandbox fault-0 with status=failed checkpoint=failed-8589cd1b9eac
+2026-11-29 08:15:12,215 DEBUG crab.workers.filesystem: Filesystem checkpoint worker finished for sandbox=fault-0 checkpoint=ckpt-fbd0670387ea executed=True
+2026-11-29 08:15:12,262 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:12,365 DEBUG crab.interceptor: Released pending response gate: sandbox_id=fault-0 request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9 generation=4
+2026-11-29 08:15:12,365 DEBUG crab.interceptor: Finished waiting for response gate: sandbox_id=fault-0 generation=4 released=True
+2026-11-29 08:15:12,366 INFO crab.system: DIAG.coord.loop.exit sandbox=fault-0 iters=1 redispatched=False
+2026-11-29 08:15:12,366 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=False
+2026-11-29 08:15:12,367 DEBUG crab.interceptor: Marked request end: sandbox_id=fault-0 request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9 provider=openai active=0 completed=4
+2026-11-29 08:15:12,368 DEBUG crab.system: DIAG.monitor.event sandbox=fault-0 event_type=request_end request_id=6ea0aea6-b29c-4423-966d-dc4156417eb9
+2026-11-29 08:15:22,585 DEBUG crab.interceptor: Intercepting request start: request_id=7891eac5-1daf-493c-86d4-bd81a5494924 sandbox_id=fault-0 provider=openai path=/v1/chat/completions client_host=128.110.96.58 body_bytes=5933
+2026-11-29 08:15:22,585 DEBUG crab.interceptor: Marked request start: sandbox_id=fault-0 request_id=7891eac5-1daf-493c-86d4-bd81a5494924 provider=openai active=1 total=5
+2026-11-29 08:15:22,585 DEBUG crab.interceptor: Armed response gate: sandbox_id=fault-0 request_id=7891eac5-1daf-493c-86d4-bd81a5494924 generation=5
+2026-11-29 08:15:22,585 DEBUG crab.system: DIAG.coord.check.find_pending sandbox=fault-0 request_id=7891eac5-1daf-493c-86d4-bd81a5494924 found=5
+2026-11-29 08:15:22,585 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=True
+2026-11-29 08:15:22,585 DEBUG crab.system: DIAG.monitor.request_start sandbox=fault-0 request_id=7891eac5-1daf-493c-86d4-bd81a5494924 should_coord=True
+2026-11-29 08:15:22,586 DEBUG crab.interceptor: Forwarding request upstream: path=/v1/chat/completions header_count=7 payload_bytes=5933 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:15:22,586 INFO crab.system: DIAG.coord.dispatch.submitted sandbox=fault-0
+2026-11-29 08:15:22,586 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:22,586 DEBUG crab.system: DIAG.coord.loop.execute sandbox=fault-0 iter=1 request_id=7891eac5-1daf-493c-86d4-bd81a5494924 generation=5
+2026-11-29 08:15:22,586 DEBUG crab.scheduler: Querying scheduler for sandbox fault-0
+2026-11-29 08:15:22,587 DEBUG crab.interceptor: Received upstream response: path=/v1/chat/completions status_code=200 response_bytes=674
+2026-11-29 08:15:22,589 DEBUG crab.interceptor: Intercepting request complete: request_id=7891eac5-1daf-493c-86d4-bd81a5494924 sandbox_id=fault-0 status_code=200 response_bytes=674
+2026-11-29 08:15:22,589 DEBUG crab.interceptor: Intercepted request response of request_id=7891eac5-1daf-493c-86d4-bd81a5494924: (200, [('Server', 'BaseHTTP/0.6 Python/3.12.3'), ('Date', 'Sun, 29 Nov 2026 15:15:22 GMT'), ('Content-Type', 'application/json'), ('Content-Length', '674'), ('Connection', 'close')], b'{"id":"chatcmpl-terminus-5f12f01cc50a4df4910aec890b516c37","object":"chat.completion","created":1795965322,"model":"anthropic/claude-opus-4-6","choices":[{"index":0,"message":{"role":"assistant","content":"{\\"analysis\\": \\"Source repositories are now enabled. I can download the pmars source package.\\", \\"plan\\": \\"1. Download the pmars source package to /app.\\\\n2. Examine the source structure.\\\\n3. Build without X11 support.\\\\n4. Install to /usr/local/bin/pmars.\\", \\"commands\\": [{\\"keystrokes\\": \\"cd /app && apt-get source pmars\\\\n\\", \\"duration\\": 10.0}]}"},"finish_reason":"stop"}],"usage":{"prompt_tokens":0,"completion_tokens":0,"total_tokens":0},"trace_index":4}')
+2026-11-29 08:15:22,589 DEBUG crab.interceptor: Waiting for response gate release: sandbox_id=fault-0 generation=5 timeout=None
+2026-11-29 08:15:22,740 INFO crab.scheduler: Scheduler evaluated sandbox fault-0 with policy=fault-tolerance should_checkpoint=True reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True is_incremental_process=False parent_process_checkpoint=None
+2026-11-29 08:15:22,741 INFO crab.scheduler: Scheduler selected checkpoint for sandbox fault-0 reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True
+2026-11-29 08:15:22,744 INFO crab.system: Checkpoint captured live request sandbox=fault-0 request_id=7891eac5-1daf-493c-86d4-bd81a5494924 generation=5 group_kind=None group_id=None
+2026-11-29 08:15:22,744 DEBUG crab.executor: Updated job record job_id=job-c3d9629a0387 type=checkpoint status=pending
+2026-11-29 08:15:22,744 INFO crab.executor: Queued checkpoint job job-c3d9629a0387 for sandbox fault-0
+2026-11-29 08:15:22,745 DEBUG crab.executor: Updated job record job_id=job-c3d9629a0387 type=checkpoint status=running
+2026-11-29 08:15:22,746 INFO crab.executor: Starting checkpoint job job-c3d9629a0387 for sandbox fault-0 queue_class=fifo
+2026-11-29 08:15:22,746 DEBUG crab.executor: Running checkpoint job job-c3d9629a0387 attempt=1
+2026-11-29 08:15:22,927 INFO crab.workers.composite: Starting composite checkpoint for job job-c3d9629a0387 sandbox=fault-0 checkpoint=ckpt-63ff63bba34b
+2026-11-29 08:15:22,927 DEBUG crab.workers.process: Running process checkpoint worker for sandbox=fault-0 checkpoint=ckpt-63ff63bba34b runtime=runc
+2026-11-29 08:15:22,928 DEBUG crab.workers.filesystem: Running filesystem checkpoint worker for sandbox=fault-0 checkpoint=ckpt-63ff63bba34b runtime=runc
+2026-11-29 08:15:23,048 DEBUG crab.workers.filesystem: Filesystem checkpoint worker finished for sandbox=fault-0 checkpoint=ckpt-63ff63bba34b executed=True
+2026-11-29 08:15:23,067 ERROR crab.runtime.runc: Runtime command failed rc=1 command=runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-63ff63bba34b/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-63ff63bba34b/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0 stdout= stderr=time="2026-11-29T08:15:23-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-63ff63bba34b/work/dump.log\""
+time="2026-11-29T08:15:23-07:00" level=warning msg="324:(00.039077) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:23-07:00" level=warning msg="325:(00.039096) Found regular file mapping, OK"
+time="2026-11-29T08:15:23-07:00" level=warning msg="326:(00.039150) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:23-07:00" level=warning msg="327:(00.039158) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:23-07:00" level=warning msg="328:(00.039161) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:23-07:00" level=warning msg="329:(00.039165) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:23-07:00" level=warning msg="330:(00.039194) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:23-07:00" level=warning msg=...
+time="2026-11-29T08:15:23-07:00" level=warning msg="333:(00.039287) \tRPC"
+time="2026-11-29T08:15:23-07:00" level=warning msg="334:(00.112661) Unfreezing tasks into 1"
+time="2026-11-29T08:15:23-07:00" level=warning msg="335:(00.112675) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:23-07:00" level=warning msg="336:(00.112685) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:23-07:00" level=warning msg="337:(00.112692) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:23-07:00" level=warning msg="338:(00.112731) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:23-07:00" level=warning msg=---
+time="2026-11-29T08:15:23-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:23,067 ERROR crab.executor: Checkpoint job job-c3d9629a0387 failed with an unhandled exception on attempt 1
+Traceback (most recent call last):
+  File "/users/IcyLI/workspace/crab-reproduction/crab/executor.py", line 461, in _execute_checkpoint
+    last_result = self._checkpoint_worker.checkpoint(job)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 304, in checkpoint
+    process_step, process_duration_ms = process_future.result()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 680, in _timed_checkpoint_process
+    result = self._process_worker.checkpoint(job, checkpoint_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/process.py", line 71, in checkpoint
+    status = runtime.checkpoint_process(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 1187, in checkpoint_process
+    status = self._run_status(
+             ^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2122, in _run_status
+    result = self._run_command(
+             ^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2215, in _run_command
+    raise RuntimeError(
+RuntimeError: command failed (1): runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-63ff63bba34b/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-63ff63bba34b/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0
+stdout: 
+stderr: time="2026-11-29T08:15:23-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-63ff63bba34b/work/dump.log\""
+time="2026-11-29T08:15:23-07:00" level=warning msg="324:(00.039077) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:23-07:00" level=warning msg="325:(00.039096) Found regular file mapping, OK"
+time="2026-11-29T08:15:23-07:00" level=warning msg="326:(00.039150) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:23-07:00" level=warning msg="327:(00.039158) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:23-07:00" level=warning msg="328:(00.039161) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:23-07:00" level=warning msg="329:(00.039165) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:23-07:00" level=warning msg="330:(00.039194) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:23-07:00" level=warning msg=...
+time="2026-11-29T08:15:23-07:00" level=warning msg="333:(00.039287) \tRPC"
+time="2026-11-29T08:15:23-07:00" level=warning msg="334:(00.112661) Unfreezing tasks into 1"
+time="2026-11-29T08:15:23-07:00" level=warning msg="335:(00.112675) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:23-07:00" level=warning msg="336:(00.112685) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:23-07:00" level=warning msg="337:(00.112692) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:23-07:00" level=warning msg="338:(00.112731) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:23-07:00" level=warning msg=---
+time="2026-11-29T08:15:23-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:23,070 DEBUG crab.executor: Updated job record job_id=job-c3d9629a0387 type=checkpoint status=failed
+2026-11-29 08:15:23,070 ERROR crab.executor: Finished checkpoint job job-c3d9629a0387 for sandbox fault-0 with status=failed checkpoint=failed-923027447553
+2026-11-29 08:15:23,086 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:23,212 DEBUG crab.interceptor: Released pending response gate: sandbox_id=fault-0 request_id=7891eac5-1daf-493c-86d4-bd81a5494924 generation=5
+2026-11-29 08:15:23,213 DEBUG crab.interceptor: Finished waiting for response gate: sandbox_id=fault-0 generation=5 released=True
+2026-11-29 08:15:23,213 INFO crab.system: DIAG.coord.loop.exit sandbox=fault-0 iters=1 redispatched=False
+2026-11-29 08:15:23,214 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=False
+2026-11-29 08:15:23,214 DEBUG crab.interceptor: Marked request end: sandbox_id=fault-0 request_id=7891eac5-1daf-493c-86d4-bd81a5494924 provider=openai active=0 completed=5
+2026-11-29 08:15:23,215 DEBUG crab.system: DIAG.monitor.event sandbox=fault-0 event_type=request_end request_id=7891eac5-1daf-493c-86d4-bd81a5494924
+2026-11-29 08:15:33,303 DEBUG crab.interceptor: Intercepting request start: request_id=26c504cf-4699-4966-be2e-c23c8b791bff sandbox_id=fault-0 provider=openai path=/v1/chat/completions client_host=128.110.96.58 body_bytes=6361
+2026-11-29 08:15:33,303 DEBUG crab.interceptor: Marked request start: sandbox_id=fault-0 request_id=26c504cf-4699-4966-be2e-c23c8b791bff provider=openai active=1 total=6
+2026-11-29 08:15:33,304 DEBUG crab.interceptor: Armed response gate: sandbox_id=fault-0 request_id=26c504cf-4699-4966-be2e-c23c8b791bff generation=6
+2026-11-29 08:15:33,304 DEBUG crab.system: DIAG.coord.check.find_pending sandbox=fault-0 request_id=26c504cf-4699-4966-be2e-c23c8b791bff found=6
+2026-11-29 08:15:33,304 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=True
+2026-11-29 08:15:33,304 DEBUG crab.system: DIAG.monitor.request_start sandbox=fault-0 request_id=26c504cf-4699-4966-be2e-c23c8b791bff should_coord=True
+2026-11-29 08:15:33,305 DEBUG crab.interceptor: Forwarding request upstream: path=/v1/chat/completions header_count=7 payload_bytes=6361 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:15:33,305 INFO crab.system: DIAG.coord.dispatch.submitted sandbox=fault-0
+2026-11-29 08:15:33,306 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:33,306 DEBUG crab.system: DIAG.coord.loop.execute sandbox=fault-0 iter=1 request_id=26c504cf-4699-4966-be2e-c23c8b791bff generation=6
+2026-11-29 08:15:33,307 DEBUG crab.scheduler: Querying scheduler for sandbox fault-0
+2026-11-29 08:15:33,308 DEBUG crab.interceptor: Received upstream response: path=/v1/chat/completions status_code=200 response_bytes=832
+2026-11-29 08:15:33,310 DEBUG crab.interceptor: Intercepting request complete: request_id=26c504cf-4699-4966-be2e-c23c8b791bff sandbox_id=fault-0 status_code=200 response_bytes=832
+2026-11-29 08:15:33,310 DEBUG crab.interceptor: Intercepted request response of request_id=26c504cf-4699-4966-be2e-c23c8b791bff: (200, [('Server', 'BaseHTTP/0.6 Python/3.12.3'), ('Date', 'Sun, 29 Nov 2026 15:15:33 GMT'), ('Content-Type', 'application/json'), ('Content-Length', '832'), ('Connection', 'close')], b'{"id":"chatcmpl-terminus-ac2c993278c849728d90251c9b04f7f7","object":"chat.completion","created":1795965333,"model":"anthropic/claude-opus-4-6","choices":[{"index":0,"message":{"role":"assistant","content":"{\\"analysis\\": \\"The pmars source has been extracted to /app/pmars-0.9.4. Now I need to examine the build system and compile without X11 support.\\", \\"plan\\": \\"1. Look at the source structure, especially the Makefile to understand how to build without X11.\\\\n2. Build and install.\\", \\"commands\\": [{\\"keystrokes\\": \\"ls /app/pmars-0.9.4/\\\\n\\", \\"duration\\": 0.1}, {\\"keystrokes\\": \\"ls /app/pmars-0.9.4/src/\\\\n\\", \\"duration\\": 0.1}, {\\"keystrokes\\": \\"cat /app/pmars-0.9.4/src/Makefile\\\\n\\", \\"duration\\": 0.1}]}"},"finish_reason":"stop"}],"usage":{"prompt_tokens":0,"completion_tokens":0,"total_tokens":0},"trace_index":5}')
+2026-11-29 08:15:33,310 DEBUG crab.interceptor: Waiting for response gate release: sandbox_id=fault-0 generation=6 timeout=None
+2026-11-29 08:15:33,479 INFO crab.scheduler: Scheduler evaluated sandbox fault-0 with policy=fault-tolerance should_checkpoint=True reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True is_incremental_process=False parent_process_checkpoint=None
+2026-11-29 08:15:33,479 INFO crab.scheduler: Scheduler selected checkpoint for sandbox fault-0 reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True
+2026-11-29 08:15:33,482 INFO crab.system: Checkpoint captured live request sandbox=fault-0 request_id=26c504cf-4699-4966-be2e-c23c8b791bff generation=6 group_kind=None group_id=None
+2026-11-29 08:15:33,483 DEBUG crab.executor: Updated job record job_id=job-971e7a59d2f3 type=checkpoint status=pending
+2026-11-29 08:15:33,483 INFO crab.executor: Queued checkpoint job job-971e7a59d2f3 for sandbox fault-0
+2026-11-29 08:15:33,484 DEBUG crab.executor: Updated job record job_id=job-971e7a59d2f3 type=checkpoint status=running
+2026-11-29 08:15:33,484 INFO crab.executor: Starting checkpoint job job-971e7a59d2f3 for sandbox fault-0 queue_class=fifo
+2026-11-29 08:15:33,484 DEBUG crab.executor: Running checkpoint job job-971e7a59d2f3 attempt=1
+2026-11-29 08:15:33,640 INFO crab.workers.composite: Starting composite checkpoint for job job-971e7a59d2f3 sandbox=fault-0 checkpoint=ckpt-cfcd22ecd696
+2026-11-29 08:15:33,640 DEBUG crab.workers.process: Running process checkpoint worker for sandbox=fault-0 checkpoint=ckpt-cfcd22ecd696 runtime=runc
+2026-11-29 08:15:33,641 DEBUG crab.workers.filesystem: Running filesystem checkpoint worker for sandbox=fault-0 checkpoint=ckpt-cfcd22ecd696 runtime=runc
+2026-11-29 08:15:33,755 DEBUG crab.workers.filesystem: Filesystem checkpoint worker finished for sandbox=fault-0 checkpoint=ckpt-cfcd22ecd696 executed=True
+2026-11-29 08:15:33,764 ERROR crab.runtime.runc: Runtime command failed rc=1 command=runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-cfcd22ecd696/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-cfcd22ecd696/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0 stdout= stderr=time="2026-11-29T08:15:33-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-cfcd22ecd696/work/dump.log\""
+time="2026-11-29T08:15:33-07:00" level=warning msg="324:(00.038673) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:33-07:00" level=warning msg="325:(00.038693) Found regular file mapping, OK"
+time="2026-11-29T08:15:33-07:00" level=warning msg="326:(00.038733) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:33-07:00" level=warning msg="327:(00.038739) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:33-07:00" level=warning msg="328:(00.038743) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:33-07:00" level=warning msg="329:(00.038747) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:33-07:00" level=warning msg="330:(00.038764) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:33-07:00" level=warning msg=...
+time="2026-11-29T08:15:33-07:00" level=warning msg="333:(00.038866) \tRPC"
+time="2026-11-29T08:15:33-07:00" level=warning msg="334:(00.095595) Unfreezing tasks into 1"
+time="2026-11-29T08:15:33-07:00" level=warning msg="335:(00.095609) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:33-07:00" level=warning msg="336:(00.095618) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:33-07:00" level=warning msg="337:(00.095624) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:33-07:00" level=warning msg="338:(00.095679) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:33-07:00" level=warning msg=---
+time="2026-11-29T08:15:33-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:33,765 ERROR crab.executor: Checkpoint job job-971e7a59d2f3 failed with an unhandled exception on attempt 1
+Traceback (most recent call last):
+  File "/users/IcyLI/workspace/crab-reproduction/crab/executor.py", line 461, in _execute_checkpoint
+    last_result = self._checkpoint_worker.checkpoint(job)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 304, in checkpoint
+    process_step, process_duration_ms = process_future.result()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 680, in _timed_checkpoint_process
+    result = self._process_worker.checkpoint(job, checkpoint_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/process.py", line 71, in checkpoint
+    status = runtime.checkpoint_process(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 1187, in checkpoint_process
+    status = self._run_status(
+             ^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2122, in _run_status
+    result = self._run_command(
+             ^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2215, in _run_command
+    raise RuntimeError(
+RuntimeError: command failed (1): runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-cfcd22ecd696/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-cfcd22ecd696/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0
+stdout: 
+stderr: time="2026-11-29T08:15:33-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-cfcd22ecd696/work/dump.log\""
+time="2026-11-29T08:15:33-07:00" level=warning msg="324:(00.038673) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:33-07:00" level=warning msg="325:(00.038693) Found regular file mapping, OK"
+time="2026-11-29T08:15:33-07:00" level=warning msg="326:(00.038733) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:33-07:00" level=warning msg="327:(00.038739) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:33-07:00" level=warning msg="328:(00.038743) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:33-07:00" level=warning msg="329:(00.038747) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:33-07:00" level=warning msg="330:(00.038764) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:33-07:00" level=warning msg=...
+time="2026-11-29T08:15:33-07:00" level=warning msg="333:(00.038866) \tRPC"
+time="2026-11-29T08:15:33-07:00" level=warning msg="334:(00.095595) Unfreezing tasks into 1"
+time="2026-11-29T08:15:33-07:00" level=warning msg="335:(00.095609) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:33-07:00" level=warning msg="336:(00.095618) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:33-07:00" level=warning msg="337:(00.095624) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:33-07:00" level=warning msg="338:(00.095679) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:33-07:00" level=warning msg=---
+time="2026-11-29T08:15:33-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:33,767 DEBUG crab.executor: Updated job record job_id=job-971e7a59d2f3 type=checkpoint status=failed
+2026-11-29 08:15:33,767 ERROR crab.executor: Finished checkpoint job job-971e7a59d2f3 for sandbox fault-0 with status=failed checkpoint=failed-356b9c842c4a
+2026-11-29 08:15:33,806 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:33,927 DEBUG crab.interceptor: Released pending response gate: sandbox_id=fault-0 request_id=26c504cf-4699-4966-be2e-c23c8b791bff generation=6
+2026-11-29 08:15:33,928 DEBUG crab.interceptor: Finished waiting for response gate: sandbox_id=fault-0 generation=6 released=True
+2026-11-29 08:15:33,928 INFO crab.system: DIAG.coord.loop.exit sandbox=fault-0 iters=1 redispatched=False
+2026-11-29 08:15:33,929 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=False
+2026-11-29 08:15:33,931 DEBUG crab.interceptor: Marked request end: sandbox_id=fault-0 request_id=26c504cf-4699-4966-be2e-c23c8b791bff provider=openai active=0 completed=6
+2026-11-29 08:15:33,931 DEBUG crab.system: DIAG.monitor.event sandbox=fault-0 event_type=request_end request_id=26c504cf-4699-4966-be2e-c23c8b791bff
+2026-11-29 08:15:34,404 DEBUG crab.interceptor: Intercepting request start: request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f sandbox_id=fault-0 provider=openai path=/v1/chat/completions client_host=128.110.96.58 body_bytes=6947
+2026-11-29 08:15:34,404 DEBUG crab.interceptor: Marked request start: sandbox_id=fault-0 request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f provider=openai active=1 total=7
+2026-11-29 08:15:34,404 DEBUG crab.interceptor: Armed response gate: sandbox_id=fault-0 request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f generation=7
+2026-11-29 08:15:34,405 DEBUG crab.system: DIAG.coord.check.find_pending sandbox=fault-0 request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f found=7
+2026-11-29 08:15:34,405 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=True
+2026-11-29 08:15:34,405 DEBUG crab.system: DIAG.monitor.request_start sandbox=fault-0 request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f should_coord=True
+2026-11-29 08:15:34,406 DEBUG crab.interceptor: Forwarding request upstream: path=/v1/chat/completions header_count=7 payload_bytes=6947 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:15:34,406 INFO crab.system: DIAG.coord.dispatch.submitted sandbox=fault-0
+2026-11-29 08:15:34,406 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:34,407 DEBUG crab.system: DIAG.coord.loop.execute sandbox=fault-0 iter=1 request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f generation=7
+2026-11-29 08:15:34,408 DEBUG crab.scheduler: Querying scheduler for sandbox fault-0
+2026-11-29 08:15:34,409 DEBUG crab.interceptor: Received upstream response: path=/v1/chat/completions status_code=200 response_bytes=856
+2026-11-29 08:15:34,411 DEBUG crab.interceptor: Intercepting request complete: request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f sandbox_id=fault-0 status_code=200 response_bytes=856
+2026-11-29 08:15:34,411 DEBUG crab.interceptor: Intercepted request response of request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f: (200, [('Server', 'BaseHTTP/0.6 Python/3.12.3'), ('Date', 'Sun, 29 Nov 2026 15:15:34 GMT'), ('Content-Type', 'application/json'), ('Content-Length', '856'), ('Connection', 'close')], b'{"id":"chatcmpl-terminus-b9d4430d9c194aaa90c8be4966fc9a27","object":"chat.completion","created":1795965334,"model":"anthropic/claude-opus-4-6","choices":[{"index":0,"message":{"role":"assistant","content":"{\\"analysis\\": \\"I can see the Makefile. It has `-DXWINGRAPHX` in CFLAGS and `-lX11` in LIB. To build without X11, I need to remove those. I\'ll override CFLAGS and LIB on the make command line.\\", \\"plan\\": \\"1. Build pmars from /app/pmars-0.9.4/src/ with CFLAGS that exclude XWINGRAPHX and LIB set to empty.\\\\n2. Install the binary to /usr/local/bin/pmars.\\\\n3. Test with the provided command.\\", \\"commands\\": [{\\"keystrokes\\": \\"cd /app/pmars-0.9.4/src && make CFLAGS=\'-O -DEXT94 -DPERMUTATE -DRWLIMIT\' LIB=\'\'\\\\n\\", \\"duration\\": 5.0}]}"},"finish_reason":"stop"}],"usage":{"prompt_tokens":0,"completion_tokens":0,"total_tokens":0},"trace_index":6}')
+2026-11-29 08:15:34,412 DEBUG crab.interceptor: Waiting for response gate release: sandbox_id=fault-0 generation=7 timeout=None
+2026-11-29 08:15:34,571 INFO crab.scheduler: Scheduler evaluated sandbox fault-0 with policy=fault-tolerance should_checkpoint=True reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True is_incremental_process=False parent_process_checkpoint=None
+2026-11-29 08:15:34,572 INFO crab.scheduler: Scheduler selected checkpoint for sandbox fault-0 reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True
+2026-11-29 08:15:34,575 INFO crab.system: Checkpoint captured live request sandbox=fault-0 request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f generation=7 group_kind=None group_id=None
+2026-11-29 08:15:34,576 DEBUG crab.executor: Updated job record job_id=job-528a372db804 type=checkpoint status=pending
+2026-11-29 08:15:34,576 INFO crab.executor: Queued checkpoint job job-528a372db804 for sandbox fault-0
+2026-11-29 08:15:34,577 DEBUG crab.executor: Updated job record job_id=job-528a372db804 type=checkpoint status=running
+2026-11-29 08:15:34,577 INFO crab.executor: Starting checkpoint job job-528a372db804 for sandbox fault-0 queue_class=fifo
+2026-11-29 08:15:34,577 DEBUG crab.executor: Running checkpoint job job-528a372db804 attempt=1
+2026-11-29 08:15:34,730 INFO crab.workers.composite: Starting composite checkpoint for job job-528a372db804 sandbox=fault-0 checkpoint=ckpt-4e8e1603fbdb
+2026-11-29 08:15:34,731 DEBUG crab.workers.filesystem: Running filesystem checkpoint worker for sandbox=fault-0 checkpoint=ckpt-4e8e1603fbdb runtime=runc
+2026-11-29 08:15:34,732 DEBUG crab.workers.process: Running process checkpoint worker for sandbox=fault-0 checkpoint=ckpt-4e8e1603fbdb runtime=runc
+2026-11-29 08:15:34,854 DEBUG crab.workers.filesystem: Filesystem checkpoint worker finished for sandbox=fault-0 checkpoint=ckpt-4e8e1603fbdb executed=True
+2026-11-29 08:15:34,859 ERROR crab.runtime.runc: Runtime command failed rc=1 command=runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4e8e1603fbdb/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4e8e1603fbdb/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0 stdout= stderr=time="2026-11-29T08:15:34-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4e8e1603fbdb/work/dump.log\""
+time="2026-11-29T08:15:34-07:00" level=warning msg="324:(00.036692) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:34-07:00" level=warning msg="325:(00.036710) Found regular file mapping, OK"
+time="2026-11-29T08:15:34-07:00" level=warning msg="326:(00.036749) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:34-07:00" level=warning msg="327:(00.036755) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:34-07:00" level=warning msg="328:(00.036759) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:34-07:00" level=warning msg="329:(00.036762) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:34-07:00" level=warning msg="330:(00.036777) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:34-07:00" level=warning msg=...
+time="2026-11-29T08:15:34-07:00" level=warning msg="333:(00.036868) \tRPC"
+time="2026-11-29T08:15:34-07:00" level=warning msg="334:(00.099984) Unfreezing tasks into 1"
+time="2026-11-29T08:15:34-07:00" level=warning msg="335:(00.100006) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:34-07:00" level=warning msg="336:(00.100015) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:34-07:00" level=warning msg="337:(00.100021) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:34-07:00" level=warning msg="338:(00.100051) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:34-07:00" level=warning msg=---
+time="2026-11-29T08:15:34-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:34,860 ERROR crab.executor: Checkpoint job job-528a372db804 failed with an unhandled exception on attempt 1
+Traceback (most recent call last):
+  File "/users/IcyLI/workspace/crab-reproduction/crab/executor.py", line 461, in _execute_checkpoint
+    last_result = self._checkpoint_worker.checkpoint(job)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 304, in checkpoint
+    process_step, process_duration_ms = process_future.result()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 680, in _timed_checkpoint_process
+    result = self._process_worker.checkpoint(job, checkpoint_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/process.py", line 71, in checkpoint
+    status = runtime.checkpoint_process(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 1187, in checkpoint_process
+    status = self._run_status(
+             ^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2122, in _run_status
+    result = self._run_command(
+             ^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2215, in _run_command
+    raise RuntimeError(
+RuntimeError: command failed (1): runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4e8e1603fbdb/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4e8e1603fbdb/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0
+stdout: 
+stderr: time="2026-11-29T08:15:34-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-4e8e1603fbdb/work/dump.log\""
+time="2026-11-29T08:15:34-07:00" level=warning msg="324:(00.036692) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:34-07:00" level=warning msg="325:(00.036710) Found regular file mapping, OK"
+time="2026-11-29T08:15:34-07:00" level=warning msg="326:(00.036749) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:34-07:00" level=warning msg="327:(00.036755) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:34-07:00" level=warning msg="328:(00.036759) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:34-07:00" level=warning msg="329:(00.036762) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:34-07:00" level=warning msg="330:(00.036777) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:34-07:00" level=warning msg=...
+time="2026-11-29T08:15:34-07:00" level=warning msg="333:(00.036868) \tRPC"
+time="2026-11-29T08:15:34-07:00" level=warning msg="334:(00.099984) Unfreezing tasks into 1"
+time="2026-11-29T08:15:34-07:00" level=warning msg="335:(00.100006) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:34-07:00" level=warning msg="336:(00.100015) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:34-07:00" level=warning msg="337:(00.100021) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:34-07:00" level=warning msg="338:(00.100051) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:34-07:00" level=warning msg=---
+time="2026-11-29T08:15:34-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:34,862 DEBUG crab.executor: Updated job record job_id=job-528a372db804 type=checkpoint status=failed
+2026-11-29 08:15:34,862 ERROR crab.executor: Finished checkpoint job job-528a372db804 for sandbox fault-0 with status=failed checkpoint=failed-c43e55bcf953
+2026-11-29 08:15:34,907 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:35,012 DEBUG crab.interceptor: Released pending response gate: sandbox_id=fault-0 request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f generation=7
+2026-11-29 08:15:35,012 DEBUG crab.interceptor: Finished waiting for response gate: sandbox_id=fault-0 generation=7 released=True
+2026-11-29 08:15:35,012 INFO crab.system: DIAG.coord.loop.exit sandbox=fault-0 iters=1 redispatched=False
+2026-11-29 08:15:35,013 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=False
+2026-11-29 08:15:35,015 DEBUG crab.interceptor: Marked request end: sandbox_id=fault-0 request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f provider=openai active=0 completed=7
+2026-11-29 08:15:35,015 DEBUG crab.system: DIAG.monitor.event sandbox=fault-0 event_type=request_end request_id=2cfae8e7-8191-4ea2-b5d3-6f1b6dd0f04f
+2026-11-29 08:15:40,092 DEBUG crab.interceptor: Intercepting request start: request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825 sandbox_id=fault-0 provider=openai path=/v1/chat/completions client_host=128.110.96.58 body_bytes=7557
+2026-11-29 08:15:40,093 DEBUG crab.interceptor: Marked request start: sandbox_id=fault-0 request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825 provider=openai active=1 total=8
+2026-11-29 08:15:40,093 DEBUG crab.interceptor: Armed response gate: sandbox_id=fault-0 request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825 generation=8
+2026-11-29 08:15:40,094 DEBUG crab.system: DIAG.coord.check.find_pending sandbox=fault-0 request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825 found=8
+2026-11-29 08:15:40,094 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=True
+2026-11-29 08:15:40,094 DEBUG crab.system: DIAG.monitor.request_start sandbox=fault-0 request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825 should_coord=True
+2026-11-29 08:15:40,094 DEBUG crab.interceptor: Forwarding request upstream: path=/v1/chat/completions header_count=7 payload_bytes=7557 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:15:40,095 INFO crab.system: DIAG.coord.dispatch.submitted sandbox=fault-0
+2026-11-29 08:15:40,095 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:40,096 DEBUG crab.system: DIAG.coord.loop.execute sandbox=fault-0 iter=1 request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825 generation=8
+2026-11-29 08:15:40,096 DEBUG crab.scheduler: Querying scheduler for sandbox fault-0
+2026-11-29 08:15:40,098 DEBUG crab.interceptor: Received upstream response: path=/v1/chat/completions status_code=200 response_bytes=828
+2026-11-29 08:15:40,100 DEBUG crab.interceptor: Intercepting request complete: request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825 sandbox_id=fault-0 status_code=200 response_bytes=828
+2026-11-29 08:15:40,101 DEBUG crab.interceptor: Intercepted request response of request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825: (200, [('Server', 'BaseHTTP/0.6 Python/3.12.3'), ('Date', 'Sun, 29 Nov 2026 15:15:40 GMT'), ('Content-Type', 'application/json'), ('Content-Length', '828'), ('Connection', 'close')], b'{"id":"chatcmpl-terminus-b41463b7b836470dbd02a2e582243a2d","object":"chat.completion","created":1795965340,"model":"anthropic/claude-opus-4-6","choices":[{"index":0,"message":{"role":"assistant","content":"{\\"analysis\\": \\"pMARS compiled successfully without X11 support. Now I need to install the binary and test it.\\", \\"plan\\": \\"1. Copy the binary to /usr/local/bin/pmars.\\\\n2. Create test warrior files (flashpaper.red and rave.red) and test the build.\\", \\"commands\\": [{\\"keystrokes\\": \\"cp /app/pmars-0.9.4/src/pmars /usr/local/bin/pmars\\\\n\\", \\"duration\\": 0.1}, {\\"keystrokes\\": \\"ls /app/pmars-0.9.4/warriors/\\\\n\\", \\"duration\\": 0.1}, {\\"keystrokes\\": \\"ldd /usr/local/bin/pmars\\\\n\\", \\"duration\\": 0.1}]}"},"finish_reason":"stop"}],"usage":{"prompt_tokens":0,"completion_tokens":0,"total_tokens":0},"trace_index":7}')
+2026-11-29 08:15:40,101 DEBUG crab.interceptor: Waiting for response gate release: sandbox_id=fault-0 generation=8 timeout=None
+2026-11-29 08:15:40,276 INFO crab.scheduler: Scheduler evaluated sandbox fault-0 with policy=fault-tolerance should_checkpoint=True reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True is_incremental_process=False parent_process_checkpoint=None
+2026-11-29 08:15:40,276 INFO crab.scheduler: Scheduler selected checkpoint for sandbox fault-0 reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True
+2026-11-29 08:15:40,279 INFO crab.system: Checkpoint captured live request sandbox=fault-0 request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825 generation=8 group_kind=None group_id=None
+2026-11-29 08:15:40,280 DEBUG crab.executor: Updated job record job_id=job-55095db3a7dc type=checkpoint status=pending
+2026-11-29 08:15:40,280 INFO crab.executor: Queued checkpoint job job-55095db3a7dc for sandbox fault-0
+2026-11-29 08:15:40,281 DEBUG crab.executor: Updated job record job_id=job-55095db3a7dc type=checkpoint status=running
+2026-11-29 08:15:40,281 INFO crab.executor: Starting checkpoint job job-55095db3a7dc for sandbox fault-0 queue_class=fifo
+2026-11-29 08:15:40,282 DEBUG crab.executor: Running checkpoint job job-55095db3a7dc attempt=1
+2026-11-29 08:15:40,285 INFO benchmarks.real_host_scenario_base: Injecting fault into sandbox=fault-0
+2026-11-29 08:15:40,285 INFO benchmarks.real_host_scenario_base: Waiting for fault injection window sandbox=fault-0 timeout_s=60.0
+2026-11-29 08:15:40,401 INFO crab.workers.composite: Starting composite checkpoint for job job-55095db3a7dc sandbox=fault-0 checkpoint=ckpt-3f859a0c1746
+2026-11-29 08:15:40,402 DEBUG crab.workers.process: Running process checkpoint worker for sandbox=fault-0 checkpoint=ckpt-3f859a0c1746 runtime=runc
+2026-11-29 08:15:40,402 DEBUG crab.workers.filesystem: Running filesystem checkpoint worker for sandbox=fault-0 checkpoint=ckpt-3f859a0c1746 runtime=runc
+2026-11-29 08:15:40,510 DEBUG crab.workers.filesystem: Filesystem checkpoint worker finished for sandbox=fault-0 checkpoint=ckpt-3f859a0c1746 executed=True
+2026-11-29 08:15:40,527 ERROR crab.runtime.runc: Runtime command failed rc=1 command=runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-3f859a0c1746/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-3f859a0c1746/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0 stdout= stderr=time="2026-11-29T08:15:40-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-3f859a0c1746/work/dump.log\""
+time="2026-11-29T08:15:40-07:00" level=warning msg="324:(00.032533) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:40-07:00" level=warning msg="325:(00.032549) Found regular file mapping, OK"
+time="2026-11-29T08:15:40-07:00" level=warning msg="326:(00.032582) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:40-07:00" level=warning msg="327:(00.032588) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:40-07:00" level=warning msg="328:(00.032591) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:40-07:00" level=warning msg="329:(00.032594) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:40-07:00" level=warning msg="330:(00.032622) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:40-07:00" level=warning msg=...
+time="2026-11-29T08:15:40-07:00" level=warning msg="333:(00.032721) \tRPC"
+time="2026-11-29T08:15:40-07:00" level=warning msg="334:(00.097947) Unfreezing tasks into 1"
+time="2026-11-29T08:15:40-07:00" level=warning msg="335:(00.097962) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:40-07:00" level=warning msg="336:(00.097971) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:40-07:00" level=warning msg="337:(00.097977) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:40-07:00" level=warning msg="338:(00.098009) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:40-07:00" level=warning msg=---
+time="2026-11-29T08:15:40-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:40,527 ERROR crab.executor: Checkpoint job job-55095db3a7dc failed with an unhandled exception on attempt 1
+Traceback (most recent call last):
+  File "/users/IcyLI/workspace/crab-reproduction/crab/executor.py", line 461, in _execute_checkpoint
+    last_result = self._checkpoint_worker.checkpoint(job)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 304, in checkpoint
+    process_step, process_duration_ms = process_future.result()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/composite.py", line 680, in _timed_checkpoint_process
+    result = self._process_worker.checkpoint(job, checkpoint_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/workers/process.py", line 71, in checkpoint
+    status = runtime.checkpoint_process(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 1187, in checkpoint_process
+    status = self._run_status(
+             ^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2122, in _run_status
+    result = self._run_command(
+             ^^^^^^^^^^^^^^^^^^
+  File "/users/IcyLI/workspace/crab-reproduction/crab/runtime/runc.py", line 2215, in _run_command
+    raise RuntimeError(
+RuntimeError: command failed (1): runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state checkpoint --image-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-3f859a0c1746/process --work-path /tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-3f859a0c1746/work --leave-running=true --tcp-established --shell-job --tcp-skip-in-flight --ext-unix-sk fault-0
+stdout: 
+stderr: time="2026-11-29T08:15:40-07:00" level=warning msg="--- Quoting \"/tmp/crab_scenario_bench_xjp927bh/checkpoints/fault-0/ckpt-3f859a0c1746/work/dump.log\""
+time="2026-11-29T08:15:40-07:00" level=warning msg="324:(00.032533) Handling VMA with the following smaps entry: 7e4e960cd000-7e4e960f5000 r--p 00000000 00:43 1000                       /usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)"
+time="2026-11-29T08:15:40-07:00" level=warning msg="325:(00.032549) Found regular file mapping, OK"
+time="2026-11-29T08:15:40-07:00" level=warning msg="326:(00.032582) Dumping path for -3 fd via self 14 [/usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)]"
+time="2026-11-29T08:15:40-07:00" level=warning msg="327:(00.032588) Strip ' (deleted)' tag from './usr/lib/x86_64-linux-gnu/libc.so.6 (deleted)'"
+time="2026-11-29T08:15:40-07:00" level=warning msg="328:(00.032591) Dumping ghost file for fd 14 id 0x2"
+time="2026-11-29T08:15:40-07:00" level=warning msg="329:(00.032594) Error (criu/files-reg.c:1031): Can't dump ghost file /usr/lib/x86_64-linux-gnu/libc.so.6 of 1264640 size, increase limit"
+time="2026-11-29T08:15:40-07:00" level=warning msg="330:(00.032622) Error (criu/cr-dump.c:1444): Collect mappings (pid: 2430884) failed with -1"
+time="2026-11-29T08:15:40-07:00" level=warning msg=...
+time="2026-11-29T08:15:40-07:00" level=warning msg="333:(00.032721) \tRPC"
+time="2026-11-29T08:15:40-07:00" level=warning msg="334:(00.097947) Unfreezing tasks into 1"
+time="2026-11-29T08:15:40-07:00" level=warning msg="335:(00.097962) \tUnseizing 2430884 into 1"
+time="2026-11-29T08:15:40-07:00" level=warning msg="336:(00.097971) \tUnseizing 2430956 into 1"
+time="2026-11-29T08:15:40-07:00" level=warning msg="337:(00.097977) \tUnseizing 2430957 into 1"
+time="2026-11-29T08:15:40-07:00" level=warning msg="338:(00.098009) Error (criu/cr-dump.c:2005): Dumping FAILED."
+time="2026-11-29T08:15:40-07:00" level=warning msg=---
+time="2026-11-29T08:15:40-07:00" level=error msg="criu failed: type DUMP errno 0"
+2026-11-29 08:15:40,529 DEBUG crab.executor: Updated job record job_id=job-55095db3a7dc type=checkpoint status=failed
+2026-11-29 08:15:40,530 ERROR crab.executor: Finished checkpoint job job-55095db3a7dc for sandbox fault-0 with status=failed checkpoint=failed-29749eabda9d
+2026-11-29 08:15:40,596 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:15:40,718 DEBUG crab.interceptor: Released pending response gate: sandbox_id=fault-0 request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825 generation=8
+2026-11-29 08:15:40,719 DEBUG crab.interceptor: Finished waiting for response gate: sandbox_id=fault-0 generation=8 released=True
+2026-11-29 08:15:40,719 INFO crab.system: DIAG.coord.loop.exit sandbox=fault-0 iters=1 redispatched=False
+2026-11-29 08:15:40,720 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=False
+2026-11-29 08:15:40,720 DEBUG crab.interceptor: Marked request end: sandbox_id=fault-0 request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825 provider=openai active=0 completed=8
+2026-11-29 08:15:40,721 DEBUG crab.system: DIAG.monitor.event sandbox=fault-0 event_type=request_end request_id=8ed64ca6-d35b-4383-aad2-ba2c7b18d825
+2026-11-29 08:15:40,724 INFO benchmarks.real_host_scenario_base: Fault injection window ready sandbox=fault-0
+2026-11-29 08:15:40,839 INFO benchmarks.real_host_scenario_base: Injected fault into sandbox=fault-0
+2026-11-29 08:15:40,966 INFO benchmarks.real_host_scenario_base: Benchmark notifying fault sandbox=fault-0 reason=fault
+2026-11-29 08:15:40,966 INFO crab.system: Received fault notification for sandbox=fault-0 reason=fault
+2026-11-29 08:15:41,116 INFO crab.system: Recovery loop dequeued event sandbox=fault-0 event_type=fault reason=fault
+2026-11-29 08:15:41,117 INFO crab.system: Handling recovery event sandbox=fault-0 event_type=fault reason=fault
+2026-11-29 08:15:41,118 DEBUG crab.storage.local: Listed 1 checkpoints for sandbox=fault-0
+2026-11-29 08:15:41,118 INFO crab.system: Resolved latest checkpoint for recovery sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:15:41,118 INFO crab.system: Starting recovery restore sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:15:41,118 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:15:41,119 DEBUG crab.storage.local: Listed 1 checkpoints for sandbox=fault-0
+2026-11-29 08:15:41,119 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:15:41,120 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:15:41,120 INFO crab.system: Running manual restore for sandbox fault-0 checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:15:41,120 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:15:41,121 DEBUG crab.storage.local: Listed 1 checkpoints for sandbox=fault-0
+2026-11-29 08:15:41,121 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:15:41,132 DEBUG crab.executor: Updated job record job_id=job-0dc16f8a806d type=restore status=pending
+2026-11-29 08:15:41,133 INFO crab.executor: Queued restore job job-0dc16f8a806d for sandbox fault-0 checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:15:41,133 DEBUG crab.executor: Updated job record job_id=job-0dc16f8a806d type=restore status=running
+2026-11-29 08:15:41,133 INFO crab.executor: Starting restore job job-0dc16f8a806d for sandbox fault-0 checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:15:41,134 DEBUG crab.executor: Running restore job job-0dc16f8a806d attempt=1
+2026-11-29 08:15:41,134 INFO crab.workers.composite: Starting composite restore for job job-0dc16f8a806d sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:15:41,134 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:15:41,134 DEBUG crab.storage.local: Listed 1 checkpoints for sandbox=fault-0
+2026-11-29 08:15:41,135 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:15:42,185 DEBUG crab.workers.filesystem: Filesystem restore worker finished for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 restore_checkpoint=ckpt-33e12c4e8c52 executed=True
+2026-11-29 08:15:42,353 DEBUG crab.workers.process: Process restore worker finished for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 restore_checkpoint=ckpt-33e12c4e8c52 executed=True
+2026-11-29 08:15:42,353 INFO crab.workers.composite: Composite restore succeeded for job job-0dc16f8a806d sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:15:42,354 DEBUG crab.executor: Updated job record job_id=job-0dc16f8a806d type=restore status=succeeded
+2026-11-29 08:15:42,354 INFO crab.executor: Finished restore job job-0dc16f8a806d for sandbox fault-0 checkpoint=ckpt-33e12c4e8c52 with status=succeeded
+2026-11-29 08:15:42,448 INFO crab.system: Manual restore for sandbox fault-0 checkpoint=ckpt-33e12c4e8c52 finished with status=succeeded
+2026-11-29 08:15:42,449 INFO crab.system: Recovery restore succeeded sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:15:42,449 INFO crab.system: Finished recovery event sandbox=fault-0 event_type=fault status=restored checkpoint=ckpt-33e12c4e8c52 message=
+2026-11-29 08:15:42,520 INFO benchmarks.real_host_scenario_base: Observed recovery record sandbox=fault-0 event_type=fault status=restored checkpoint=ckpt-33e12c4e8c52
+2026-11-29 08:15:45,002 INFO integrations.agents.terminus: Replaying terminus commands after restore sandbox=fault-0 restore_trace_cursor=1 replay_target=13 count=12
+2026-11-29 08:16:12,133 DEBUG crab.interceptor: Intercepting request start: request_id=b20f1871-793d-42d5-bf9a-67687629473f sandbox_id=fault-0 provider=openai path=/v1/chat/completions client_host=128.110.96.58 body_bytes=8139
+2026-11-29 08:16:12,134 DEBUG crab.interceptor: Marked request start: sandbox_id=fault-0 request_id=b20f1871-793d-42d5-bf9a-67687629473f provider=openai active=1 total=9
+2026-11-29 08:16:12,135 DEBUG crab.interceptor: Armed response gate: sandbox_id=fault-0 request_id=b20f1871-793d-42d5-bf9a-67687629473f generation=9
+2026-11-29 08:16:12,135 DEBUG crab.system: DIAG.coord.check.find_pending sandbox=fault-0 request_id=b20f1871-793d-42d5-bf9a-67687629473f found=9
+2026-11-29 08:16:12,135 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=True
+2026-11-29 08:16:12,135 DEBUG crab.system: DIAG.monitor.request_start sandbox=fault-0 request_id=b20f1871-793d-42d5-bf9a-67687629473f should_coord=True
+2026-11-29 08:16:12,136 DEBUG crab.interceptor: Forwarding request upstream: path=/v1/chat/completions header_count=7 payload_bytes=8139 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:16:12,136 INFO crab.system: DIAG.coord.dispatch.submitted sandbox=fault-0
+2026-11-29 08:16:12,137 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:16:12,137 DEBUG crab.system: DIAG.coord.loop.execute sandbox=fault-0 iter=1 request_id=b20f1871-793d-42d5-bf9a-67687629473f generation=9
+2026-11-29 08:16:12,138 DEBUG crab.scheduler: Querying scheduler for sandbox fault-0
+2026-11-29 08:16:12,139 DEBUG crab.interceptor: Received upstream response: path=/v1/chat/completions status_code=200 response_bytes=730
+2026-11-29 08:16:12,141 DEBUG crab.interceptor: Intercepting request complete: request_id=b20f1871-793d-42d5-bf9a-67687629473f sandbox_id=fault-0 status_code=200 response_bytes=730
+2026-11-29 08:16:12,141 DEBUG crab.interceptor: Intercepted request response of request_id=b20f1871-793d-42d5-bf9a-67687629473f: (200, [('Server', 'BaseHTTP/0.6 Python/3.12.3'), ('Date', 'Sun, 29 Nov 2026 15:16:12 GMT'), ('Content-Type', 'application/json'), ('Content-Length', '730'), ('Connection', 'close')], b'{"id":"chatcmpl-terminus-5f4cbe518eb444f7a08835aee5e914bb","object":"chat.completion","created":1795965372,"model":"anthropic/claude-opus-4-6","choices":[{"index":0,"message":{"role":"assistant","content":"{\\"analysis\\": \\"Binary is installed and has no X11 dependencies (only libc.so.6). Now I need to test it with the provided command using the warrior files from the source package.\\", \\"plan\\": \\"Run the test command with the warrior files from the source package.\\", \\"commands\\": [{\\"keystrokes\\": \\"cd /app/pmars-0.9.4/warriors && pmars -b -r 50 -f flashpaper.red rave.red | tail -n 1\\\\n\\", \\"duration\\": 2.0}]}"},"finish_reason":"stop"}],"usage":{"prompt_tokens":0,"completion_tokens":0,"total_tokens":0},"trace_index":8}')
+2026-11-29 08:16:12,141 DEBUG crab.interceptor: Waiting for response gate release: sandbox_id=fault-0 generation=9 timeout=None
+2026-11-29 08:16:12,178 INFO crab.scheduler: Scheduler evaluated sandbox fault-0 with policy=fault-tolerance should_checkpoint=True reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True is_incremental_process=False parent_process_checkpoint=None
+2026-11-29 08:16:12,179 INFO crab.scheduler: Scheduler selected checkpoint for sandbox fault-0 reason=llm_request_window_available observed_process_changed=True observed_filesystem_changed=True checkpoint_process=True checkpoint_filesystem=True leave_running=True
+2026-11-29 08:16:12,181 INFO crab.system: Checkpoint captured live request sandbox=fault-0 request_id=b20f1871-793d-42d5-bf9a-67687629473f generation=9 group_kind=None group_id=None
+2026-11-29 08:16:12,182 DEBUG crab.executor: Updated job record job_id=job-6b46714c4561 type=checkpoint status=pending
+2026-11-29 08:16:12,182 INFO crab.executor: Queued checkpoint job job-6b46714c4561 for sandbox fault-0
+2026-11-29 08:16:12,182 DEBUG crab.executor: Updated job record job_id=job-6b46714c4561 type=checkpoint status=running
+2026-11-29 08:16:12,183 INFO crab.executor: Starting checkpoint job job-6b46714c4561 for sandbox fault-0 queue_class=fifo
+2026-11-29 08:16:12,183 DEBUG crab.executor: Running checkpoint job job-6b46714c4561 attempt=1
+2026-11-29 08:16:12,229 INFO crab.workers.composite: Starting composite checkpoint for job job-6b46714c4561 sandbox=fault-0 checkpoint=ckpt-4b06c27529a4
+2026-11-29 08:16:12,230 DEBUG crab.workers.process: Running process checkpoint worker for sandbox=fault-0 checkpoint=ckpt-4b06c27529a4 runtime=runc
+2026-11-29 08:16:12,230 DEBUG crab.workers.filesystem: Running filesystem checkpoint worker for sandbox=fault-0 checkpoint=ckpt-4b06c27529a4 runtime=runc
+2026-11-29 08:16:12,403 DEBUG crab.workers.process: Process checkpoint worker finished for sandbox=fault-0 checkpoint=ckpt-4b06c27529a4 executed=True process_kind=full artifacts=1
+2026-11-29 08:16:12,431 DEBUG crab.workers.filesystem: Filesystem checkpoint worker finished for sandbox=fault-0 checkpoint=ckpt-4b06c27529a4 executed=True
+2026-11-29 08:16:12,433 DEBUG crab.storage.local: Stored artifact process_checkpoint.json for sandbox=fault-0 checkpoint=ckpt-4b06c27529a4 at /tmp/crab_scenario_bench_xjp927bh/storage/artifacts/fault-0/ckpt-4b06c27529a4/process/process_checkpoint.json (1228 bytes)
+2026-11-29 08:16:12,434 DEBUG crab.storage.local: Stored artifact filesystem_checkpoint.json for sandbox=fault-0 checkpoint=ckpt-4b06c27529a4 at /tmp/crab_scenario_bench_xjp927bh/storage/artifacts/fault-0/ckpt-4b06c27529a4/filesystem/filesystem_checkpoint.json (830 bytes)
+2026-11-29 08:16:12,434 DEBUG crab.workers.composite: Stored 2 artifacts for job job-6b46714c4561 sandbox=fault-0 checkpoint=ckpt-4b06c27529a4
+2026-11-29 08:16:12,436 DEBUG crab.storage.local: Stored manifest for sandbox=fault-0 checkpoint=ckpt-4b06c27529a4 at /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-4b06c27529a4.json
+2026-11-29 08:16:12,437 INFO crab.workers.composite: Composite checkpoint succeeded for job job-6b46714c4561 sandbox=fault-0 checkpoint=ckpt-4b06c27529a4
+2026-11-29 08:16:12,438 DEBUG crab.executor: Updated job record job_id=job-6b46714c4561 type=checkpoint status=succeeded
+2026-11-29 08:16:12,438 INFO crab.executor: Finished checkpoint job job-6b46714c4561 for sandbox fault-0 with status=succeeded checkpoint=ckpt-4b06c27529a4
+2026-11-29 08:16:12,439 DEBUG crab.scheduler: Recorded last checkpoint time for sandbox fault-0 at 2026-11-29T15:16:12.438141+00:00
+2026-11-29 08:16:12,439 DEBUG crab.scheduler: Recorded process checkpoint sandbox=fault-0 checkpoint=ckpt-4b06c27529a4 incremental=False chain_length=0
+2026-11-29 08:16:12,439 INFO crab.scheduler: Marked checkpoint complete for sandbox fault-0 at 2026-11-29T15:16:12.438141+00:00 process=ckpt-4b06c27529a4 incremental=False
+2026-11-29 08:16:12,449 DEBUG crab.storage.local: Listed 2 checkpoints for sandbox=fault-0
+2026-11-29 08:16:12,449 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:16:12,450 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-4b06c27529a4 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-4b06c27529a4.json
+2026-11-29 08:16:12,537 DEBUG crab.interceptor: Released pending response gate: sandbox_id=fault-0 request_id=b20f1871-793d-42d5-bf9a-67687629473f generation=9
+2026-11-29 08:16:12,537 DEBUG crab.interceptor: Finished waiting for response gate: sandbox_id=fault-0 generation=9 released=True
+2026-11-29 08:16:12,537 INFO crab.system: DIAG.coord.loop.exit sandbox=fault-0 iters=1 redispatched=False
+2026-11-29 08:16:12,537 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=False
+2026-11-29 08:16:12,538 DEBUG crab.interceptor: Marked request end: sandbox_id=fault-0 request_id=b20f1871-793d-42d5-bf9a-67687629473f provider=openai active=0 completed=9
+2026-11-29 08:16:12,538 DEBUG crab.system: DIAG.monitor.event sandbox=fault-0 event_type=request_end request_id=b20f1871-793d-42d5-bf9a-67687629473f
+2026-11-29 08:16:14,621 DEBUG crab.interceptor: Intercepting request start: request_id=151f9493-3953-4e51-a405-8d79421f2804 sandbox_id=fault-0 provider=openai path=/v1/chat/completions client_host=128.110.96.58 body_bytes=8623
+2026-11-29 08:16:14,621 DEBUG crab.interceptor: Marked request start: sandbox_id=fault-0 request_id=151f9493-3953-4e51-a405-8d79421f2804 provider=openai active=1 total=10
+2026-11-29 08:16:14,621 DEBUG crab.interceptor: Armed response gate: sandbox_id=fault-0 request_id=151f9493-3953-4e51-a405-8d79421f2804 generation=10
+2026-11-29 08:16:14,621 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=True
+2026-11-29 08:16:14,622 DEBUG crab.interceptor: Forwarding request upstream: path=/v1/chat/completions header_count=7 payload_bytes=8623 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:16:14,622 DEBUG crab.system: DIAG.coord.check.find_pending sandbox=fault-0 request_id=151f9493-3953-4e51-a405-8d79421f2804 found=10
+2026-11-29 08:16:14,623 DEBUG crab.system: DIAG.monitor.request_start sandbox=fault-0 request_id=151f9493-3953-4e51-a405-8d79421f2804 should_coord=True
+2026-11-29 08:16:14,623 INFO crab.system: DIAG.coord.dispatch.submitted sandbox=fault-0
+2026-11-29 08:16:14,623 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:16:14,624 DEBUG crab.system: DIAG.coord.loop.execute sandbox=fault-0 iter=1 request_id=151f9493-3953-4e51-a405-8d79421f2804 generation=10
+2026-11-29 08:16:14,624 DEBUG crab.scheduler: Querying scheduler for sandbox fault-0
+2026-11-29 08:16:14,626 DEBUG crab.interceptor: Received upstream response: path=/v1/chat/completions status_code=200 response_bytes=874
+2026-11-29 08:16:14,628 DEBUG crab.interceptor: Intercepting request complete: request_id=151f9493-3953-4e51-a405-8d79421f2804 sandbox_id=fault-0 status_code=200 response_bytes=874
+2026-11-29 08:16:14,628 DEBUG crab.interceptor: Intercepted request response of request_id=151f9493-3953-4e51-a405-8d79421f2804: (200, [('Server', 'BaseHTTP/0.6 Python/3.12.3'), ('Date', 'Sun, 29 Nov 2026 15:16:14 GMT'), ('Content-Type', 'application/json'), ('Content-Length', '874'), ('Connection', 'close')], b'{"id":"chatcmpl-terminus-8fad4480903149f2a2136dcbcf2812b6","object":"chat.completion","created":1795965374,"model":"anthropic/claude-opus-4-6","choices":[{"index":0,"message":{"role":"assistant","content":"{\\"analysis\\": \\"Everything is working correctly:\\\\n1. pMARS source was obtained from Debian packages (apt-get source pmars)\\\\n2. Source extracted to /app/pmars-0.9.4\\\\n3. Built without X11 support (no -DXWINGRAPHX flag, no -lX11 library)\\\\n4. Binary installed to /usr/local/bin/pmars\\\\n5. ldd confirms no X11 dependencies (only libc.so.6)\\\\n6. Test command outputs \'Results: 12 32 6\' - correct format with three integers\\", \\"plan\\": \\"Task is complete. The binary is built, installed, and tested successfully.\\", \\"commands\\": [], \\"task_complete\\": true}"},"finish_reason":"stop"}],"usage":{"prompt_tokens":0,"completion_tokens":0,"total_tokens":0},"trace_index":9}')
+2026-11-29 08:16:14,628 DEBUG crab.interceptor: Waiting for response gate release: sandbox_id=fault-0 generation=10 timeout=None
+2026-11-29 08:16:14,674 DEBUG crab.scheduler: Scheduler evaluated sandbox fault-0 with policy=fault-tolerance should_checkpoint=False reason=no_change_signal observed_process_changed=False observed_filesystem_changed=False checkpoint_process=False checkpoint_filesystem=False leave_running=True is_incremental_process=False parent_process_checkpoint=None
+2026-11-29 08:16:14,686 DEBUG crab.scheduler: Scheduler declined checkpoint for sandbox fault-0 reason=no_change_signal
+2026-11-29 08:16:14,686 DEBUG crab.interceptor: Released pending response gate: sandbox_id=fault-0 request_id=151f9493-3953-4e51-a405-8d79421f2804 generation=10
+2026-11-29 08:16:14,686 DEBUG crab.interceptor: Finished waiting for response gate: sandbox_id=fault-0 generation=10 released=True
+2026-11-29 08:16:14,686 INFO crab.system: DIAG.coord.loop.exit sandbox=fault-0 iters=1 redispatched=False
+2026-11-29 08:16:14,687 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=False
+2026-11-29 08:16:14,687 DEBUG crab.interceptor: Marked request end: sandbox_id=fault-0 request_id=151f9493-3953-4e51-a405-8d79421f2804 provider=openai active=0 completed=10
+2026-11-29 08:16:14,687 DEBUG crab.system: DIAG.monitor.event sandbox=fault-0 event_type=request_end request_id=151f9493-3953-4e51-a405-8d79421f2804
+2026-11-29 08:16:14,693 DEBUG crab.interceptor: Intercepting request start: request_id=a1235f1f-afcd-4c2c-9f03-954fcd2e96bf sandbox_id=fault-0 provider=openai path=/v1/chat/completions client_host=128.110.96.58 body_bytes=9499
+2026-11-29 08:16:14,693 DEBUG crab.interceptor: Marked request start: sandbox_id=fault-0 request_id=a1235f1f-afcd-4c2c-9f03-954fcd2e96bf provider=openai active=1 total=11
+2026-11-29 08:16:14,693 DEBUG crab.interceptor: Armed response gate: sandbox_id=fault-0 request_id=a1235f1f-afcd-4c2c-9f03-954fcd2e96bf generation=11
+2026-11-29 08:16:14,693 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=True
+2026-11-29 08:16:14,693 DEBUG crab.system: DIAG.coord.check.find_pending sandbox=fault-0 request_id=a1235f1f-afcd-4c2c-9f03-954fcd2e96bf found=11
+2026-11-29 08:16:14,694 DEBUG crab.interceptor: Forwarding request upstream: path=/v1/chat/completions header_count=7 payload_bytes=9499 upstream_url=http://127.0.0.1:42467
+2026-11-29 08:16:14,694 DEBUG crab.system: DIAG.monitor.request_start sandbox=fault-0 request_id=a1235f1f-afcd-4c2c-9f03-954fcd2e96bf should_coord=True
+2026-11-29 08:16:14,694 INFO crab.system: DIAG.coord.dispatch.submitted sandbox=fault-0
+2026-11-29 08:16:14,694 DEBUG crab.system: DIAG.coord.dispatch.skipped_already_active sandbox=fault-0
+2026-11-29 08:16:14,695 DEBUG crab.system: DIAG.coord.loop.execute sandbox=fault-0 iter=1 request_id=a1235f1f-afcd-4c2c-9f03-954fcd2e96bf generation=11
+2026-11-29 08:16:14,695 DEBUG crab.scheduler: Querying scheduler for sandbox fault-0
+2026-11-29 08:16:14,695 DEBUG crab.interceptor: Received upstream response: path=/v1/chat/completions status_code=200 response_bytes=874
+2026-11-29 08:16:14,696 DEBUG crab.interceptor: Intercepting request complete: request_id=a1235f1f-afcd-4c2c-9f03-954fcd2e96bf sandbox_id=fault-0 status_code=200 response_bytes=874
+2026-11-29 08:16:14,698 DEBUG crab.interceptor: Intercepted request response of request_id=a1235f1f-afcd-4c2c-9f03-954fcd2e96bf: (200, [('Server', 'BaseHTTP/0.6 Python/3.12.3'), ('Date', 'Sun, 29 Nov 2026 15:16:14 GMT'), ('Content-Type', 'application/json'), ('Content-Length', '874'), ('Connection', 'close')], b'{"id":"chatcmpl-terminus-bb4ff00416574b7e8e4f9f7df720d326","object":"chat.completion","created":1795965374,"model":"anthropic/claude-opus-4-6","choices":[{"index":0,"message":{"role":"assistant","content":"{\\"analysis\\": \\"Everything is verified and working:\\\\n1. pMARS source obtained from Debian packages (apt-get source pmars)\\\\n2. Source extracted to /app/pmars-0.9.4\\\\n3. Built without X11 support (no -DXWINGRAPHX, no -lX11)\\\\n4. Binary installed at /usr/local/bin/pmars\\\\n5. No X11 dependencies (confirmed via ldd - only libc)\\\\n6. Debugger is included (built without -DSERVER flag, so cdb debugger is compiled in)\\\\n7. Test command outputs \'Results: 12 32 6\' - correct format\\", \\"plan\\": \\"Task is complete.\\", \\"commands\\": [], \\"task_complete\\": true}"},"finish_reason":"stop"}],"usage":{"prompt_tokens":0,"completion_tokens":0,"total_tokens":0},"trace_index":10}')
+2026-11-29 08:16:14,698 DEBUG crab.interceptor: Waiting for response gate release: sandbox_id=fault-0 generation=11 timeout=None
+2026-11-29 08:16:14,774 DEBUG crab.scheduler: Scheduler evaluated sandbox fault-0 with policy=fault-tolerance should_checkpoint=False reason=no_change_signal observed_process_changed=False observed_filesystem_changed=False checkpoint_process=False checkpoint_filesystem=False leave_running=True is_incremental_process=False parent_process_checkpoint=None
+2026-11-29 08:16:14,784 DEBUG crab.scheduler: Scheduler declined checkpoint for sandbox fault-0 reason=no_change_signal
+2026-11-29 08:16:14,784 DEBUG crab.interceptor: Released pending response gate: sandbox_id=fault-0 request_id=a1235f1f-afcd-4c2c-9f03-954fcd2e96bf generation=11
+2026-11-29 08:16:14,784 DEBUG crab.interceptor: Finished waiting for response gate: sandbox_id=fault-0 generation=11 released=True
+2026-11-29 08:16:14,784 INFO crab.system: DIAG.coord.loop.exit sandbox=fault-0 iters=1 redispatched=False
+2026-11-29 08:16:14,785 DEBUG crab.system: Recorded interceptor state change for sandbox fault-0 pending=False
+2026-11-29 08:16:14,785 DEBUG crab.interceptor: Marked request end: sandbox_id=fault-0 request_id=a1235f1f-afcd-4c2c-9f03-954fcd2e96bf provider=openai active=0 completed=11
+2026-11-29 08:16:14,785 DEBUG crab.system: DIAG.monitor.event sandbox=fault-0 event_type=request_end request_id=a1235f1f-afcd-4c2c-9f03-954fcd2e96bf
+2026-11-29 08:16:14,787 INFO integrations.agents.terminus: Completed terminus task sandbox=fault-0 actions=14 turns=11
+2026-11-29 08:16:14,888 DEBUG crab.storage.local: Listed 2 checkpoints for sandbox=fault-0
+2026-11-29 08:16:14,891 INFO crab.scheduler: Scheduler deactivated sandbox fault-0; no further checkpoints will be scheduled
+2026-11-29 08:16:14,895 INFO benchmarks.core: Benchmark verification waiting for task completion sandbox=fault-0 timeout_s=900.000
+2026-11-29 08:16:14,909 INFO crab.runtime.runc: Runtime command returned expected non-zero rc=1 command=runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state resume fault-0 stdout= stderr=time="2026-11-29T08:16:14-07:00" level=error msg="container not paused"
+2026-11-29 08:16:14,920 INFO benchmarks.real_host_scenario_base: Benchmark task completion short-circuit sandbox=fault-0 replay_final_trace_cursor=11 trace_response_count=11
+2026-11-29 08:16:14,920 INFO benchmarks.core: Benchmark verification starting sandbox=fault-0 timeout_s=180.000
+2026-11-29 08:17:39,469 INFO benchmarks.real_host_scenario_base: Completed run-tests.sh sandbox=fault-0 exit_code=1 command=runc --root /tmp/crab_scenario_bench_xjp927bh/runtime-state exec --cwd /app --user 0:0 --env BLIS_NUM_THREADS=4 --env DEBIAN_FRONTEND=noninteractive --env HOME=/root --env LESS=-R --env LOKY_MAX_CPU_COUNT=4 --env MANPAGER=cat --env MKL_NUM_THREADS=4 --env NUMEXPR_NUM_THREADS=4 --env OMP_NUM_THREADS=4 --env OPENBLAS_NUM_THREADS=4 --env PAGER=cat --env PATH=/root/.local/crab-verification/bin:/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin --env PIP_PROGRESS_BAR=off --env PYTHONDONTWRITEBYTECODE=1 --env TEST_DIR=/tests --env TQDM_DISABLE=1 --env VECLIB_MAXIMUM_THREADS=4 fault-0 /bin/bash -lc 'bash /tests/run-tests.sh'
+2026-11-29 08:17:39,470 INFO benchmarks.real_host_scenario_base: run-tests stdout sandbox=fault-0
+Hit:1 http://deb.debian.org/debian trixie InRelease
+Hit:2 http://deb.debian.org/debian trixie-updates InRelease
+Hit:3 http://deb.debian.org/debian-security trixie-security InRelease
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  bash-completion krb5-locales libbrotli1 libcom-err2 libcurl4t64
+  libgnutls30t64 libgssapi-krb5-2 libidn2-0 libk5crypto3 libkeyutils1
+  libkrb5-3 libkrb5support0 libldap-common libldap2 libnghttp2-14 libnghttp3-9
+  libp11-kit0 libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules
+  libsasl2-modules-db libssh2-1t64 libtasn1-6 libunistring5 publicsuffix
+Suggested packages:
+  gnutls-bin krb5-doc krb5-user libsasl2-modules-gssapi-mit
+  | libsasl2-modules-gssapi-heimdal libsasl2-modules-ldap libsasl2-modules-otp
+  libsasl2-modules-sql
+The following NEW packages will be installed:
+  bash-completion curl krb5-locales libbrotli1 libcom-err2 libcurl4t64
+  libgnutls30t64 libgssapi-krb5-2 libidn2-0 libk5crypto3 libkeyutils1
+  libkrb5-3 libkrb5support0 libldap-common libldap2 libnghttp2-14 libnghttp3-9
+  libp11-kit0 libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules
+  libsasl2-modules-db libssh2-1t64 libtasn1-6 libunistring5 publicsuffix
+0 upgraded, 27 newly installed, 0 to remove and 28 not upgraded.
+Need to get 5708 kB of archives.
+After this operation, 18.3 MB of additional disk space will be used.
+Get:1 http://deb.debian.org/debian trixie/main amd64 bash-completion all 1:2.16.0-7 [319 kB]
+Get:2 http://deb.debian.org/debian-security trixie-security/main amd64 krb5-locales all 1.21.3-5+deb13u2 [102 kB]
+Get:3 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+deb13u1 [304 kB]
+Get:4 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5support0 amd64 1.21.3-5+deb13u2 [34.0 kB]
+Get:5 http://deb.debian.org/debian trixie/main amd64 libcom-err2 amd64 1.47.2-3+b12 [25.0 kB]
+Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 libk5crypto3 amd64 1.21.3-5+deb13u2 [82.0 kB]
+Get:7 http://deb.debian.org/debian trixie/main amd64 libkeyutils1 amd64 1.6.3-6 [9456 B]
+Get:8 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5-3 amd64 1.21.3-5+deb13u2 [328 kB]
+Get:9 http://deb.debian.org/debian-security trixie-security/main amd64 libgssapi-krb5-2 amd64 1.21.3-5+deb13u2 [139 kB]
+Get:10 http://deb.debian.org/debian trixie/main amd64 libunistring5 amd64 1.3-2 [477 kB]
+Get:11 http://deb.debian.org/debian trixie/main amd64 libidn2-0 amd64 2.3.8-2 [109 kB]
+Get:12 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg1-9 [19.8 kB]
+Get:13 http://deb.debian.org/debian trixie/main amd64 libsasl2-2 amd64 2.1.28+dfsg1-9 [57.5 kB]
+Get:14 http://deb.debian.org/debian trixie/main amd64 libldap2 amd64 2.6.10+dfsg-1 [194 kB]
+Get:15 http://deb.debian.org/debian trixie/main amd64 libnghttp2-14 amd64 1.64.0-1.1+deb13u2 [75.4 kB]
+Get:16 http://deb.debian.org/debian trixie/main amd64 libnghttp3-9 amd64 1.8.0-1 [67.7 kB]
+Get:17 http://deb.debian.org/debian trixie/main amd64 libpsl5t64 amd64 0.21.2-1.1+b1 [57.2 kB]
+Get:18 http://deb.debian.org/debian trixie/main amd64 libp11-kit0 amd64 0.25.5-3 [425 kB]
+Get:19 http://deb.debian.org/debian trixie/main amd64 libtasn1-6 amd64 4.20.0-2+deb13u1 [50.1 kB]
+Get:20 http://deb.debian.org/debian trixie/main amd64 libgnutls30t64 amd64 3.8.9-3+deb13u4 [1469 kB]
+Get:21 http://deb.debian.org/debian trixie/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b5 [58.8 kB]
+Get:22 http://deb.debian.org/debian trixie/main amd64 libssh2-1t64 amd64 1.11.1-1+deb13u2 [245 kB]
+Get:23 http://deb.debian.org/debian trixie/main amd64 libcurl4t64 amd64 8.14.1-2+deb13u7 [392 kB]
+Get:24 http://deb.debian.org/debian trixie/main amd64 curl amd64 8.14.1-2+deb13u7 [270 kB]
+Get:25 http://deb.debian.org/debian trixie/main amd64 libldap-common all 2.6.10+dfsg-1 [35.1 kB]
+Get:26 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules amd64 2.1.28+dfsg1-9 [66.7 kB]
+Get:27 http://deb.debian.org/debian trixie/main amd64 publicsuffix all 20250328.1952-0.1 [296 kB]
+Fetched 5708 kB in 0s (27.1 MB/s)
+Selecting previously unselected package bash-completion.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 18930 files and directories currently installed.)
+Preparing to unpack .../00-bash-completion_1%3a2.16.0-7_all.deb ...
+Unpacking bash-completion (1:2.16.0-7) ...
+Selecting previously unselected package krb5-locales.
+Preparing to unpack .../01-krb5-locales_1.21.3-5+deb13u2_all.deb ...
+Unpacking krb5-locales (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libbrotli1:amd64.
+Preparing to unpack .../02-libbrotli1_1.1.0-2+deb13u1_amd64.deb ...
+Unpacking libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+Selecting previously unselected package libkrb5support0:amd64.
+Preparing to unpack .../03-libkrb5support0_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libcom-err2:amd64.
+Preparing to unpack .../04-libcom-err2_1.47.2-3+b12_amd64.deb ...
+Unpacking libcom-err2:amd64 (1.47.2-3+b12) ...
+Selecting previously unselected package libk5crypto3:amd64.
+Preparing to unpack .../05-libk5crypto3_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libkeyutils1:amd64.
+Preparing to unpack .../06-libkeyutils1_1.6.3-6_amd64.deb ...
+Unpacking libkeyutils1:amd64 (1.6.3-6) ...
+Selecting previously unselected package libkrb5-3:amd64.
+Preparing to unpack .../07-libkrb5-3_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libgssapi-krb5-2:amd64.
+Preparing to unpack .../08-libgssapi-krb5-2_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libunistring5:amd64.
+Preparing to unpack .../09-libunistring5_1.3-2_amd64.deb ...
+Unpacking libunistring5:amd64 (1.3-2) ...
+Selecting previously unselected package libidn2-0:amd64.
+Preparing to unpack .../10-libidn2-0_2.3.8-2_amd64.deb ...
+Unpacking libidn2-0:amd64 (2.3.8-2) ...
+Selecting previously unselected package libsasl2-modules-db:amd64.
+Preparing to unpack .../11-libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb ...
+Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libsasl2-2:amd64.
+Preparing to unpack .../12-libsasl2-2_2.1.28+dfsg1-9_amd64.deb ...
+Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libldap2:amd64.
+Preparing to unpack .../13-libldap2_2.6.10+dfsg-1_amd64.deb ...
+Unpacking libldap2:amd64 (2.6.10+dfsg-1) ...
+Selecting previously unselected package libnghttp2-14:amd64.
+Preparing to unpack .../14-libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb ...
+Unpacking libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+Selecting previously unselected package libnghttp3-9:amd64.
+Preparing to unpack .../15-libnghttp3-9_1.8.0-1_amd64.deb ...
+Unpacking libnghttp3-9:amd64 (1.8.0-1) ...
+Selecting previously unselected package libpsl5t64:amd64.
+Preparing to unpack .../16-libpsl5t64_0.21.2-1.1+b1_amd64.deb ...
+Unpacking libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+Selecting previously unselected package libp11-kit0:amd64.
+Preparing to unpack .../17-libp11-kit0_0.25.5-3_amd64.deb ...
+Unpacking libp11-kit0:amd64 (0.25.5-3) ...
+Selecting previously unselected package libtasn1-6:amd64.
+Preparing to unpack .../18-libtasn1-6_4.20.0-2+deb13u1_amd64.deb ...
+Unpacking libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+Selecting previously unselected package libgnutls30t64:amd64.
+Preparing to unpack .../19-libgnutls30t64_3.8.9-3+deb13u4_amd64.deb ...
+Unpacking libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+Selecting previously unselected package librtmp1:amd64.
+Preparing to unpack .../20-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb ...
+Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+Selecting previously unselected package libssh2-1t64:amd64.
+Preparing to unpack .../21-libssh2-1t64_1.11.1-1+deb13u2_amd64.deb ...
+Unpacking libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+Selecting previously unselected package libcurl4t64:amd64.
+Preparing to unpack .../22-libcurl4t64_8.14.1-2+deb13u7_amd64.deb ...
+Unpacking libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+Selecting previously unselected package curl.
+Preparing to unpack .../23-curl_8.14.1-2+deb13u7_amd64.deb ...
+Unpacking curl (8.14.1-2+deb13u7) ...
+Selecting previously unselected package libldap-common.
+Preparing to unpack .../24-libldap-common_2.6.10+dfsg-1_all.deb ...
+Unpacking libldap-common (2.6.10+dfsg-1) ...
+Selecting previously unselected package libsasl2-modules:amd64.
+Preparing to unpack .../25-libsasl2-modules_2.1.28+dfsg1-9_amd64.deb ...
+Unpacking libsasl2-modules:amd64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package publicsuffix.
+Preparing to unpack .../26-publicsuffix_20250328.1952-0.1_all.deb ...
+Unpacking publicsuffix (20250328.1952-0.1) ...
+Setting up libkeyutils1:amd64 (1.6.3-6) ...
+Setting up libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+Setting up libsasl2-modules:amd64 (2.1.28+dfsg1-9) ...
+Setting up libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+Setting up krb5-locales (1.21.3-5+deb13u2) ...
+Setting up libcom-err2:amd64 (1.47.2-3+b12) ...
+Setting up libldap-common (2.6.10+dfsg-1) ...
+Setting up libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+Setting up bash-completion (1:2.16.0-7) ...
+Setting up libp11-kit0:amd64 (0.25.5-3) ...
+Setting up libunistring5:amd64 (1.3-2) ...
+Setting up libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+Setting up libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+Setting up libnghttp3-9:amd64 (1.8.0-1) ...
+Setting up libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+Setting up libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+Setting up libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+Setting up publicsuffix (20250328.1952-0.1) ...
+Setting up libldap2:amd64 (2.6.10+dfsg-1) ...
+Setting up libidn2-0:amd64 (2.3.8-2) ...
+Setting up libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+Setting up libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+Setting up libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+Setting up libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+Setting up curl (8.14.1-2+deb13u7) ...
+Processing triggers for libc-bin (2.41-12+deb13u5) ...
+no checksums to verify
+installing to /root/.local/bin
+  uv
+  uvx
+everything's installed!
+
+To add $HOME/.local/bin to your PATH, either restart your shell or run:
+
+    source $HOME/.local/bin/env (sh, bash, zsh)
+    source $HOME/.local/bin/env.fish (fish)
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-8.4.1, pluggy-1.7.0
+rootdir: /tests
+collected 4 items
+
+../tests/test_outputs.py FFFF                                            [100%]
+
+=================================== FAILURES ===================================
+_______________________________ test_pmars_works _______________________________
+
+    def test_pmars_works():
+        """
+        Test output format and debugger stepping.
+        """
+        binary = Path("/usr/local/bin/pmars")
+>       assert binary.exists(), "pmars not installed at /usr/local/bin/pmars"
+E       AssertionError: pmars not installed at /usr/local/bin/pmars
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/usr/local/bin/pmars').exists
+
+/tests/test_outputs.py:24: AssertionError
+_____________________________ test_headless_no_x11 _____________________________
+
+    def test_headless_no_x11():
+        """Ensure pmars was built without X11 dependencies for headless server use."""
+>       ldd_output = run_shell_command("ldd /usr/local/bin/pmars")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/tests/test_outputs.py:53: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/tests/test_outputs.py:12: in run_shell_command
+    return subprocess.check_output(cmd, shell=True, text=True).strip()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/subprocess.py:472: in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = ('ldd /usr/local/bin/pmars',)
+kwargs = {'shell': True, 'stdout': -1, 'text': True}
+process = <Popen: returncode: 1 args: 'ldd /usr/local/bin/pmars'>, stdout = ''
+stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command 'ldd /usr/local/bin/pmars' returned non-zero exit status 1.
+
+/usr/lib/python3.13/subprocess.py:577: CalledProcessError
+----------------------------- Captured stderr call -----------------------------
+ldd: /usr/local/bin/pmars: No such file or directory
+___________________________ test_debian_source_used ____________________________
+
+    def test_debian_source_used():
+        """Verify pmars source was obtained from Debian packages."""
+        source_dirs = list(Path("/app").glob("pmars-*"))
+>       assert source_dirs, (
+            "No pmars source directory found in `/app`,"
+            "Source must be extracted to `/app` as instructed."
+        )
+E       AssertionError: No pmars source directory found in `/app`,Source must be extracted to `/app` as instructed.
+E       assert []
+
+/tests/test_outputs.py:63: AssertionError
+____________________________ test_built_from_source ____________________________
+
+    def test_built_from_source():
+        """Verify pmars was actually built from source code."""
+        source_dirs = list(Path("/app").glob("pmars-*"))
+>       assert source_dirs, (
+            "No pmars source directory found in `/app`,"
+            "Source must be extracted to `/app` as instructed."
+        )
+E       AssertionError: No pmars source directory found in `/app`,Source must be extracted to `/app` as instructed.
+E       assert []
+
+/tests/test_outputs.py:76: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_outputs.py::test_pmars_works - AssertionError: pmars not...
+FAILED ../tests/test_outputs.py::test_headless_no_x11 - subprocess.CalledProc...
+FAILED ../tests/test_outputs.py::test_debian_source_used - AssertionError: No...
+FAILED ../tests/test_outputs.py::test_built_from_source - AssertionError: No ...
+============================== 4 failed in 0.09s ===============================
+2026-11-29 08:17:39,470 WARNING benchmarks.real_host_scenario_base: run-tests stderr sandbox=fault-0
+downloading uv 0.7.13 x86_64-unknown-linux-gnu
+Using CPython 3.13.5 interpreter at: /usr/bin/python3
+Creating virtual environment at: .tbench-testing
+Using Python 3.13.5 environment at: .tbench-testing
+Resolved 5 packages in 252ms
+Downloading pygments (1.2MiB)
+ Downloading pygments
+Prepared 5 packages in 276ms
+Installed 5 packages in 17ms
+ + iniconfig==2.3.1
+ + packaging==26.4
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pytest==8.4.1
+2026-11-29 08:17:39,476 INFO benchmarks.scenarios.common: Replay row finalized sandbox=fault-0 task=build-pmars should_verify=True initial_task_error='' task_error='' verification_status=failed replay_final_trace_cursor=11 trace_response_count=11 replay_is_complete=True success_ratio=0.000
+2026-11-29 08:17:39,480 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=resource_monitor.stop
+2026-11-29 08:17:39,483 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=resource_monitor.stop duration_s=0.001
+2026-11-29 08:17:39,484 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=task_runs.request_stop
+2026-11-29 08:17:39,484 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=task_runs.request_stop duration_s=0.000
+2026-11-29 08:17:39,484 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=system.stop
+2026-11-29 08:17:39,484 DEBUG crab.interceptor: Disabled sandbox response gate registry and released 1 sandbox states
+2026-11-29 08:17:39,487 INFO crab.system: Stopped CrabSystem background loops
+2026-11-29 08:17:39,488 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=system.stop duration_s=0.003
+2026-11-29 08:17:39,488 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=interceptor.stop
+2026-11-29 08:17:39,791 DEBUG crab.interceptor: Stopped interceptor server: base_url=http://0.0.0.0:39147
+2026-11-29 08:17:39,791 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=interceptor.stop duration_s=0.303
+2026-11-29 08:17:39,791 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=task_executor.shutdown
+2026-11-29 08:17:39,792 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=task_executor.shutdown duration_s=0.000
+2026-11-29 08:17:39,792 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=runtime.delete_all
+2026-11-29 08:17:39,908 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=runtime.delete_all duration_s=0.116
+2026-11-29 08:17:39,908 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=executor.shutdown
+2026-11-29 08:17:39,908 INFO crab.executor: Shutting down executor worker pool
+2026-11-29 08:17:39,910 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=executor.shutdown duration_s=0.001
+2026-11-29 08:17:39,910 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=storage.close
+2026-11-29 08:17:39,911 DEBUG crab.storage.local: Listed 2 checkpoints for sandbox=fault-0
+2026-11-29 08:17:39,911 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:17:39,912 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-4b06c27529a4 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-4b06c27529a4.json
+2026-11-29 08:17:39,914 DEBUG crab.storage.local: Listed 2 checkpoints for sandbox=fault-0
+2026-11-29 08:17:39,914 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-33e12c4e8c52 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-33e12c4e8c52.json
+2026-11-29 08:17:39,915 DEBUG crab.storage.local: Loaded manifest for sandbox=fault-0 checkpoint=ckpt-4b06c27529a4 from /tmp/crab_scenario_bench_xjp927bh/storage/manifests/fault-0/ckpt-4b06c27529a4.json
+2026-11-29 08:17:39,915 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=storage.close duration_s=0.005
+2026-11-29 08:17:39,915 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=network.cleanup
+2026-11-29 08:17:39,953 INFO integrations.sandboxes.runtime.network: Released benchmark network lease sandbox=fault-0 guest_ip=10.250.1.2 namespace=ts-832dda04
+2026-11-29 08:17:40,015 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=network.cleanup duration_s=0.099
+2026-11-29 08:17:40,015 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=llm_service.unregister_all
+2026-11-29 08:17:40,017 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=llm_service.unregister_all duration_s=0.002
+2026-11-29 08:17:40,017 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=zfs.destroy
+2026-11-29 08:17:41,773 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=zfs.destroy duration_s=1.755
+2026-11-29 08:17:41,773 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=llm_server.stop
+2026-11-29 08:17:41,781 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=llm_server.stop duration_s=0.008
+2026-11-29 08:17:41,781 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=host_inspector.stop
+2026-11-29 08:17:41,796 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=host_inspector.stop duration_s=0.016
+2026-11-29 08:17:41,797 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=host_inspector_client.close
+2026-11-29 08:17:41,797 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=host_inspector_client.close duration_s=0.000
+2026-11-29 08:17:41,797 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=telemetry.close
+2026-11-29 08:17:41,817 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=telemetry.close duration_s=0.020
+2026-11-29 08:17:41,817 INFO benchmarks.real_host_scenario_base: Benchmark teardown step start step=tmpdir.cleanup
+2026-11-29 08:17:42,007 INFO benchmarks.real_host_scenario_base: Benchmark teardown step end step=tmpdir.cleanup duration_s=0.189
+2026-11-29 08:17:42,723 INFO __main__: recovery_ms_avg: 1404.129
+2026-11-29 08:17:42,723 INFO __main__: readiness_ms_avg: 2.198
+2026-11-29 08:17:42,723 INFO __main__: end_to_end_recovery_ms_avg: 2237.545
+2026-11-29 08:17:42,723 INFO __main__: lost_actions_avg_avg: 0.000
+2026-11-29 08:17:42,723 INFO __main__: success_ratio_avg: 0.000
+2026-11-29 08:17:42,724 INFO __main__: --- Failed sandboxes (1) ---
+2026-11-29 08:17:42,724 INFO __main__: FAILED sandbox=fault-0 task=build-pmars error=
+2026-11-29 08:17:42,726 INFO __main__: log_file: /proj/nfv-measurements-PG0/crab/debug_build_failures/build-pmars/fault.log
+2026-11-29 08:17:42,726 INFO __main__: output: /proj/nfv-measurements-PG0/crab/debug_build_failures/build-pmars/fault.csv
+2026-11-29 08:17:42,726 INFO __main__: telemetry_output: /proj/nfv-measurements-PG0/crab/debug_build_failures/build-pmars/fault.telemetry.jsonl
+2026-11-29 08:17:42,726 INFO __main__: telemetry_report: /proj/nfv-measurements-PG0/crab/debug_build_failures/build-pmars/fault.telemetry.report
+2026-11-29 08:17:42,727 INFO __main__: ========== benchmark.run end status=completed config=/users/IcyLI/workspace/crab-reproduction/repro/configs/debug/fault.debug.build-pmars.yaml duration_s=276.053 ==========

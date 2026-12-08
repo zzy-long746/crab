@@ -1,0 +1,65 @@
+scenario,mode,provider,agent,llm_service,sandbox_id,task_id,iteration,success_ratio,task_error,event_type,chunks_planned,chunks_completed,iterations_planned,iterations_executed,events_injected,recoveries_succeeded,recovery_ms_avg,readiness_ms_avg,end_to_end_recovery_ms_avg,lost_actions_avg,retained_checkpoints,skipped_no_replay_checkpoint,trace_response_count,replay_final_trace_cursor,replay_is_complete,verification_status,verification_exit_code,verification_ms,verification_stdout,verification_stderr,verification_command
+fault,auto,openai,terminus,terminus_trace_replay,fault-0,build-pov-ray,1,1.0,,fault,3,3,3,3,1,1,804.2540590977296,2.4355979403480887,1230.3443719865754,0.0,17,0,22,22,True,passed,0,75401.1366480263,"Reading package lists...
+Building dependency tree...
+Reading state information...
+curl is already the newest version (8.5.0-2ubuntu10.16).
+imagemagick is already the newest version (8:6.9.12.98+dfsg1-5.2build2).
+0 upgraded, 0 newly installed, 0 to remove and 43 not upgraded.
+Collecting pytest==8.4.1
+  Downloading pytest-8.4.1-py3-none-any.whl.metadata (7.7 kB)
+Collecting pillow==11.1.0
+  Downloading pillow-11.1.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting numpy==2.3.1
+  Downloading numpy-2.3.1-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting scikit-image==0.25.0
+  Downloading scikit_image-0.25.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (14 kB)
+Collecting iniconfig>=1 (from pytest==8.4.1)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=20 (from pytest==8.4.1)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.5 (from pytest==8.4.1)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.7.2 (from pytest==8.4.1)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting scipy>=1.11.2 (from scikit-image==0.25.0)
+  Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting networkx>=3.0 (from scikit-image==0.25.0)
+  Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Collecting imageio!=2.35.0,>=2.33 (from scikit-image==0.25.0)
+  Downloading imageio-2.38.2-py3-none-any.whl.metadata (9.7 kB)
+Collecting tifffile>=2022.8.12 (from scikit-image==0.25.0)
+  Downloading tifffile-2026.11.26-py3-none-any.whl.metadata (32 kB)
+Collecting lazy-loader>=0.4 (from scikit-image==0.25.0)
+  Downloading lazy_loader-0.6-py3-none-any.whl.metadata (6.0 kB)
+Downloading pytest-8.4.1-py3-none-any.whl (365 kB)
+Downloading pillow-11.1.0-cp312-cp312-manylinux_2_28_x86_64.whl (4.5 MB)
+Downloading numpy-2.3.1-cp312-cp312-manylinux_2_28_x86_64.whl (16.6 MB)
+Downloading scikit_image-0.25.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (15.0 MB)
+Downloading imageio-2.38.2-py3-none-any.whl (328 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading lazy_loader-0.6-py3-none-any.whl (8.8 kB)
+Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+Downloading tifffile-2026.11.26-py3-none-any.whl (281 kB)
+Installing collected packages: pygments, pluggy, pillow, packaging, numpy, networkx, iniconfig, tifffile, scipy, pytest, lazy-loader, imageio, scikit-image
+Successfully installed imageio-2.38.2 iniconfig-2.3.1 lazy-loader-0.6 networkx-3.7 numpy-2.3.1 packaging-26.4 pillow-11.1.0 pluggy-1.7.0 pygments-2.21.0 pytest-8.4.1 scikit-image-0.25.0 scipy-1.18.1 tifffile-2026.11.26
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0
+rootdir: /tests
+collected 3 items
+
+../tests/test_outputs.py ...                                             [100%]
+
+==================================== PASSES ====================================
+________________________ test_illum1_render_and_verify _________________________
+----------------------------- Captured stdout call -----------------------------
+SSIM score: 0.8731
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_illum1_render_and_verify
+PASSED ../tests/test_outputs.py::test_povray_version
+PASSED ../tests/test_outputs.py::test_povray_built_from_correct_source
+============================== 3 passed in 13.36s ==============================
+",,runc --root /tmp/crab_scenario_bench_5chbw471/runtime-state exec --cwd /app --user 0:0 --env BLIS_NUM_THREADS=4 --env DEBIAN_FRONTEND=noninteractive --env HOME=/root --env LESS=-R --env LOKY_MAX_CPU_COUNT=4 --env MANPAGER=cat --env MKL_NUM_THREADS=4 --env NUMEXPR_NUM_THREADS=4 --env OMP_NUM_THREADS=4 --env OPENBLAS_NUM_THREADS=4 --env PAGER=cat --env PATH=/root/.local/crab-verification/bin:/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin --env PIP_PROGRESS_BAR=off --env PYTHONDONTWRITEBYTECODE=1 --env TEST_DIR=/tests --env TQDM_DISABLE=1 --env VECLIB_MAXIMUM_THREADS=4 fault-0 /bin/bash -lc 'bash /tests/run-tests.sh'
